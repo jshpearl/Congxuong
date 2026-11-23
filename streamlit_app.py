@@ -37,14 +37,14 @@ st.markdown("""
         padding-bottom: 3rem;
         padding-left: 1.1rem;
         padding-right: 1.1rem;
-        max-width: 660px;
+        max-width: 680px;
         margin: auto;
     }
 
     /* 4. TIÊU ĐỀ NỮ TÍNH, THANH LỊCH & NGỌT NGÀO */
     .hero-title-box {
         text-align: center;
-        padding: 20px 10px 12px 10px;
+        padding: 20px 10px 14px 10px;
         margin-bottom: 12px;
     }
     .hero-badge {
@@ -181,7 +181,7 @@ st.markdown("""
     }
 
     .chinese-word {
-        font-size: 56px;
+        font-size: 52px;
         font-weight: 800;
         color: #881337;
         margin: 0;
@@ -301,163 +301,274 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# --- DỮ LIỆU TỔNG 26 TỪ CỐT LÕI ---
+# --- DỮ LIỆU TỔNG 44 TỪ CỐT LÕI (BUỔI 1: 26 TỪ & BUỔI 2: 18 TỪ) ---
 VOCAB_DATA = [
+    # ==================== BUỔI 1: SƠ ĐỒ & BỘ PHẬN NHÀ MÁY (26 TỪ) ====================
     {
-        "id": 1,
+        "id": 1, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "工厂", "pinyin": "gōngchǎng", "meaning": "nhà máy, công xưởng",
         "collocations": ["参观工厂 (cānguān gōngchǎng) — tham quan nhà máy", "工厂规模 (gōngchǎng guīmó) — quy mô nhà xưởng", "现代化工厂 (xiàndàihuà gōngchǎng) — nhà máy hiện đại"],
         "example": "欢迎各位领导来我们工厂参观考察。(Huānyíng gèwèi lǐngdǎo lái wǒmen gōngchǎng cānguān kǎochá.) — Hoan nghênh các vị lãnh đạo đến tham quan khảo sát nhà máy chúng tôi."
     },
     {
-        "id": 2,
+        "id": 2, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "车间", "pinyin": "chējiān", "meaning": "phân xưởng sản xuất",
         "collocations": ["生产车间 (shēngchǎn chējiān) — phân xưởng sản xuất", "无尘车间 (wúchén chējiān) — phòng sạch", "总装车间 (zǒngzhuāng chējiān) — xưởng lắp ráp tổng"],
         "example": "进入生产车间之前，所有人必须戴好安全帽。(Jìnrù shēngchǎn chējiān zhīqián, suǒyǒu rén bìxū dài hǎo ānquánmào.) — Trước khi vào xưởng sản xuất, tất cả mọi người phải đội mũ bảo hộ."
     },
     {
-        "id": 3,
+        "id": 3, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "办公大楼", "pinyin": "bàngōng dàlóu", "meaning": "tòa nhà văn phòng hành chính",
         "collocations": ["行政大楼 (xíngzhèng dàlóu) — tòa nhà hành chính", "佩戴厂牌 (pèidài chǎngpái) — đeo thẻ công xưởng", "总经办 (zǒngjīngbàn) — văn phòng tổng giám đốc"],
         "example": "行政部门都在这栋办公大楼里面办公。(Xíngzhèng bùmén dōu zài zhè dòng bàngōng dàlóu lǐmiàn bàngōng.) — Các bộ phận hành chính đều làm việc trong tòa văn phòng này."
     },
     {
-        "id": 4,
+        "id": 4, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "仓库", "pinyin": "cāngkù", "meaning": "kho bãi, nhà kho",
         "collocations": ["原料仓库 (yuánliào cāngkù) — kho nguyên liệu", "成品仓库 (chéngpǐn cāngkù) — kho thành phẩm", "月底盘点 (yuèdǐ pándiǎn) — kiểm kê kho cuối tháng"],
         "example": "原料仓库在工厂东侧，靠近卸货平台。(Yuánliào cāngkù zài gōngchǎng dōng cè, kàojìn xièhuò píngtái.) — Kho nguyên liệu nằm ở phía đông nhà máy, sát ngay sàn bốc dỡ hàng."
     },
     {
-        "id": 5,
+        "id": 5, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "设备", "pinyin": "shèbèi", "meaning": "thiết bị, máy móc",
         "collocations": ["先进设备 (xiānjìn shèbèi) — thiết bị tiên tiến", "自动化设备 (zìdònghuà shèbèi) — thiết bị tự động hóa", "数控机床 (shùkòng jīchuáng) — máy gia công CNC"],
         "example": "车间里大部分生产设备都是从德国引进的。(Chējiān lǐ dà bùfen shēngchǎn shèbèi dōu shì cóng Déguó yǐnjìn de.) — Phần lớn thiết bị trong xưởng đều được nhập khẩu từ Đức."
     },
     {
-        "id": 6,
+        "id": 6, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "流水线", "pinyin": "liúshuǐxiàn", "meaning": "dây chuyền sản xuất lắp ráp",
         "collocations": ["自动化流水线 (zìdònghuà liúshuǐxiàn) — dây chuyền tự động", "流水线作业 (liúshuǐxiàn zuòyè) — thao tác trên chuyền", "流水线装配 (liúshuǐxiàn zhuāngpèi) — lắp ráp trên dây chuyền"],
         "example": "目前一号车间拥有八条全自动流水线。(Mùqián yī hào chējiān yōngyǒu bā tiáo quán zìdòng liúshuǐxiàn.) — Hiện tại xưởng số 1 sở hữu 8 dây chuyền tự động hóa hoàn toàn."
     },
     {
-        "id": 7,
+        "id": 7, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "生产部", "pinyin": "shēngchǎn bù", "meaning": "bộ phận sản xuất",
         "collocations": ["安排生产 (ānpái shēngchǎn) — bố trí lịch sản xuất", "生产能力 (shēngchǎn nénglì) — năng lực sản xuất", "生产进度 (shēngchǎn jìndù) — tiến độ sản xuất"],
         "example": "生产部主要负责按照订单保质保量完成任务。(Shēngchǎn bù zhǔyào fùzé ànzhào dìngdān bǎozhì bǎoliàng wánchéng rènwù.) — Bộ phận sản xuất phụ trách hoàn thành đơn hàng bảo đảm chất và lượng."
     },
     {
-        "id": 8,
+        "id": 8, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "生产主管", "pinyin": "shēngchǎn zhǔguǎn", "meaning": "chủ quản sản xuất",
         "collocations": ["车间主管 (chējiān zhǔguǎn) — chủ quản xưởng", "布置任务 (bùzhì rènwù) — giao nhiệm vụ sản xuất", "开早会 (kāi zǎohuì) — họp giao ban sáng"],
         "example": "生产主管正在和产线组长开早会。(Shēngchǎn zhǔguǎn zhèngzài hé chǎnxiàn zǔzhǎng kāi zǎohuì.) — Chủ quản sản xuất đang họp giao ban sáng với các tổ trưởng chuyền."
     },
     {
-        "id": 9,
+        "id": 9, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "产线组长", "pinyin": "chǎnxiàn zǔzhǎng", "meaning": "tổ trưởng chuyền sản xuất",
         "collocations": ["车间组长 (chējiān zǔzhǎng) — tổ trưởng xưởng", "巡视产线 (xúnshì chǎnxiàn) — đi tuần kiểm chuyền", "跟催进度 (gēncuī jìndù) — đôn đốc tiến độ"],
         "example": "产线组长负责管理现场作业员并监督产量。(Chǎnxiàn zǔzhǎng fùzé guǎnlǐ xiànchǎng zuòyèyuán bìng jiāndū chǎnliàng.) — Tổ trưởng chuyền quản lý công nhân và giám sát sản lượng."
     },
     {
-        "id": 10,
+        "id": 10, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "作业员", "pinyin": "zuòyèyuán", "meaning": "công nhân thao tác trực tiếp, thợ đứng chuyền",
         "collocations": ["一线作业员 (yīxiàn zuòyèyuán) — công nhân tuyến đầu", "操作规程 (cāozuò guīchéng) — quy trình thao tác", "严格遵守 (yángé zūnshǒu) — tuân thủ nghiêm ngặt"],
         "example": "作业员在工位上必须严格遵守操作规程。(Zuòyèyuán zài gōngwèi shàng bìxū yángé zūnshǒu cāozuò guīchéng.) — Công nhân tại vị trí làm việc bắt buộc phải tuân thủ nghiêm quy trình."
     },
     {
-        "id": 11,
+        "id": 11, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "品质部", "pinyin": "pǐnzhì bù", "meaning": "bộ phận quản lý chất lượng (QC/QA)",
         "collocations": ["品质主管 (pǐnzhì zhǔguǎn) — chủ quản chất lượng", "严格把关 (yángé bǎguān) — kiểm soát chặt chẽ", "不良品 (bùliángpǐn) — hàng phế phẩm, hàng lỗi"],
         "example": "如果品质部判定不合格，货物绝对不能出厂。(Rúguǒ pǐnzhì bù pàndìng bù hégé, huòwù juéduì bùnéng chūchǎng.) — Nếu bộ phận QC đánh giá không đạt, hàng tuyệt đối không được xuất xưởng."
     },
     {
-        "id": 12,
+        "id": 12, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "质检员", "pinyin": "zhìjiǎnyuán", "meaning": "nhân viên kiểm tra chất lượng (QC)",
         "collocations": ["巡检 (xúnjiǎn) — đi tuần tra kiểm tra", "首件确认 (shǒujiàn quèrèn) — duyệt mẫu sản phẩm đầu", "检验报告 (jiǎnyàn bàogào) — báo cáo kiểm phẩm"],
-        "example": "质检员正在产线上抽检产品的外观和尺寸。(Zhìjiǎnyuán zhèngzài chǎnxiàn shàng chōujiǎn chǎnpǐn de wàiguān hé chǐcunn.) — Nhân viên QC đang rút mẫu kiểm tra ngoại quan và kích thước trên chuyền."
+        "example": "质检员正在产线上抽检产品的外观和尺寸。(Zhìjiǎnyuán zhèngzài chǎnxiàn shàng chōujiǎn chǎnpǐn de wàiguān hé chǐcùn.) — Nhân viên QC đang rút mẫu kiểm tra ngoại quan và kích thước trên chuyền."
     },
     {
-        "id": 13,
+        "id": 13, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "工程部", "pinyin": "gōngchéng bù", "meaning": "bộ phận kỹ thuật, công trình",
         "collocations": ["设备工程师 (shèbèi gōngchéngshī) — kỹ sư thiết bị", "改善工艺 (gǎishàn gōngyì) — cải tiến công nghệ", "技术支持 (jìshù zhīchí) — hỗ trợ mặt kỹ thuật"],
         "example": "工程部负责制定新产品的作业指导书。(Gōngchéng bù fùzé zhìdìng xīn chǎnpǐn de zuòyè zhǐdǎoshū.) — Phòng kỹ thuật phụ trách soạn thảo tài liệu SOP cho sản phẩm mới."
     },
     {
-        "id": 14,
+        "id": 14, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "技术员", "pinyin": "jìshùyuán", "meaning": "kỹ thuật viên (chỉnh máy, bảo trì khuôn)",
         "collocations": ["现场调机 (xiànchǎng tiáojī) — căn chỉnh máy hiện trường", "维修模具 (wéixiū mójù) — sửa chữa khuôn", "排除故障 (páichú gùzhàng) — khắc phục sự cố máy"],
         "example": "机台出现故障，技术员马上过来调机。(Jītái chūxiàn gùzhàng, jìshùyuán mǎshàng guòlái tiáojī.) — Máy móc gặp sự cố, kỹ thuật viên lập tức qua căn chỉnh máy."
     },
     {
-        "id": 15,
+        "id": 15, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "生管部", "pinyin": "shēngguǎn bù", "meaning": "bộ phận sinh quản (PMC - Kế hoạch & Điều độ)",
         "collocations": ["生管排产 (shēngguǎn páichǎn) — sinh quản lên lịch sản xuất", "核对交期 (héduì jiāoqī) — đối chiếu hạn giao hàng", "产能评估 (chánnéng pínggū) — đánh giá năng suất xưởng"],
         "example": "生管部正在根据订单安排下周的排产计划。(Shēngguǎn bù zhèngzài gēnjù dìngdān ānpái xià zhōu de páichǎn jìhuà.) — Phòng sinh quản đang sắp xếp lịch sản xuất tuần tới theo đơn hàng."
     },
     {
-        "id": 16,
+        "id": 16, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "采购部", "pinyin": "cǎigòu bù", "meaning": "bộ phận thu mua",
         "collocations": ["寻找供应商 (xúnzhǎo gōngyìngshāng) — tìm nhà cung cấp", "询价采购 (xúnjià cǎigòu) — hỏi giá thu mua", "采购订单 (cǎigòu dìngdān) — đơn đặt mua hàng (PO)"],
         "example": "物料短缺时，采购部要第一时间催促供应商交货。(Wùliào duǎnquē shí, cǎigòu bù yào dì-yī shíjiān cuīcù gōngyìngshāng jiāohuò.) — Khi thiếu vật tư, phòng thu mua phải giục nhà cung cấp giao hàng ngay."
     },
     {
-        "id": 17,
+        "id": 17, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "仓管员", "pinyin": "cāngguǎnyuán", "meaning": "thủ kho, nhân viên quản lý kho",
         "collocations": ["办理入库 (bànlǐ rùkù) — làm thủ tục nhập kho", "核对库存 (héduì kùcún) — đối chiếu lượng tồn kho", "库存报表 (kùcún bàobiǎo) — báo cáo tồn kho"],
         "example": "仓管员核对送货单后才办理原材料入库。(Cāngguǎnyuán héduì sònghuòdān hòu cái bànlǐ yuáncáiliào rùkù.) — Thủ kho đối chiếu phiếu giao hàng xong mới làm thủ tục nhập kho."
     },
     {
-        "id": 18,
+        "id": 18, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "物料员", "pinyin": "wùliàoyuán", "meaning": "nhân viên tiếp liệu, cấp phát vật tư",
         "collocations": ["凭单领料 (píngdān lǐngliào) — lĩnh liệu theo phiếu", "现场配送 (xiànchǎng pèisòng) — phát vật tư tại chỗ", "领料单 (lǐngliàodān) — phiếu lĩnh vật tư"],
         "example": "产线物料员拿着领料单去仓库领配件。(Chǎnxiàn wùliàoyuán názhe lǐngliàodān qù cāngkù lǐng pèijiàn.) — Nhân viên tiếp liệu của chuyền cầm phiếu lĩnh liệu lên kho nhận linh kiện."
     },
     {
-        "id": 19,
+        "id": 19, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "研发部", "pinyin": "yánfā bù", "meaning": "bộ phận nghiên cứu và phát triển (R&D)",
         "collocations": ["研发中心 (yánfā zhōngxīn) — trung tâm R&D", "打样员 (dǎyàngyuán) — nhân viên làm mẫu thử", "新产品开发 (xīn chǎnpǐn kāifā) — phát triển sản phẩm mới"],
         "example": "研发部负责根据客户样品进行图纸设计。(Yánfā bù fùzé gēnjù kèhù yàngpǐn jìnxíng túzhǐ shèjì.) — Phòng R&D phụ trách thiết kế bản vẽ dựa theo mẫu của khách hàng."
     },
     {
-        "id": 20,
+        "id": 20, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "安全帽", "pinyin": "ānquánmào", "meaning": "mũ bảo hộ lao động",
         "collocations": ["佩戴安全帽 (pèidài ānquánmào) — đội mũ bảo hộ", "劳保用品 (láobǎo yòngpǐn) — đồ bảo hộ lao động", "安全规范 (ānquán guīfàn) — quy chuẩn an toàn"],
         "example": "不戴安全帽，严禁进入生产车间！(Bù dài ānquánmào, yánjìn jìnrù shēngchǎn chējiān!) — Không đội mũ bảo hộ, nghiêm cấm bước vào xưởng sản xuất!"
     },
     {
-        "id": 21,
+        "id": 21, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "收到", "pinyin": "shōudào", "meaning": "đã nhận được (chỉ thị, thông báo)",
         "collocations": ["收到指示 (shōudào zhǐshì) — đã nhận được chỉ thị", "收到通知 (shōudào tōngzhī) — đã nhận thông báo", "收到回复 (shōudào huífù) — đã nhận phản hồi"],
         "example": "收到，我马上安排车间组长挑选不良品。(Shōudào, wǒ mǎshàng ānpái chējiān zǔzhǎng tiāoxuǎn bùliángpǐn.) — Đã nhận, tôi bố trí tổ trưởng lựa hàng lỗi ra ngay."
     },
     {
-        "id": 22,
+        "id": 22, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "马上", "pinyin": "mǎshàng", "meaning": "ngay lập tức",
         "collocations": ["马上处理 (mǎshàng chǔlǐ) — xử lý ngay lập tức", "马上跟进 (mǎshàng gēnjìn) — bám sát tiến độ ngay", "马上核实 (mǎshàng héshí) — xác minh lại ngay"],
         "example": "收到通知，我马上通知产线组织加班。(Shōudào tōngzhī, wǒ mǎshàng tōngzhī chǎnxiàn zǔzhī jiābān.) — Nhận thông báo, tôi lập tức báo chuyền tăng ca ngay."
     },
     {
-        "id": 23,
+        "id": 23, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "核对", "pinyin": "héduì", "meaning": "đối chiếu, so sánh kiểm tra lại",
         "collocations": ["核对物料 (héduì wùliào) — đối chiếu vật tư", "核对数量 (héduì shùliàng) — đối chiếu số lượng", "麻烦核对 (máfan héduì) — phiền đối chiếu giúp"],
         "example": "麻烦仓库帮忙核对这批面料的实际库存。(Máfan cāngkù bāngmáng héduì zhè pī miànliào de shíjì kùcún.) — Phiền kho hỗ trợ đối chiếu lượng tồn kho thực tế của lô vải này."
     },
     {
-        "id": 24,
+        "id": 24, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "发", "pinyin": "fā", "meaning": "gửi (tin nhắn, mail), phát (vật liệu)",
         "collocations": ["发群里 (fā qún lǐ) — gửi vào trong nhóm", "发料单 (fāliàodān) — phiếu cấp phát vật tư", "发邮件 (fā yóujiàn) — gửi email"],
         "example": "生产日报表已经发群里，请主管查阅。(Shēngchǎn rì bàobiǎo yǐjīng fā qún lǐ, qǐng zhǔguǎn cháyuè.) — Báo cáo ngày đã gửi vào nhóm, mời chủ quản duyệt."
     },
     {
-        "id": 25,
+        "id": 25, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "确认", "pinyin": "quèrèn", "meaning": "xác nhận",
         "collocations": ["请确认 (qǐng quèrèn) — xin vui lòng xác nhận", "签字确认 (qiānzì quèrèn) — ký tên xác nhận", "首件确认 (shǒujiàn quèrèn) — duyệt mẫu đầu chuyền"],
         "example": "排产计划已发群里，请各位主管确认。(Páichǎn jìhuà yǐ fā qún lǐ, qǐng gèwèi zhǔguǎn quèrèn.) — Lịch sản xuất đã gửi nhóm, xin các chủ quản xác nhận giúp."
     },
     {
-        "id": 26,
+        "id": 26, "lesson": "Buổi 1: Sơ đồ & Bộ phận",
         "word": "异常", "pinyin": "yìcháng", "meaning": "bất thường, sự cố phát sinh",
         "collocations": ["现场异常 (xiànchǎng yìcháng) — sự cố tại hiện trường", "品质异常 (pǐnzhì yìcháng) — bất thường chất lượng", "异常反馈 (yìcháng fǎnkuì) — báo cáo sự cố"],
         "example": "产线一有异常，必须立刻向上级汇报。(Chǎnxiàn yī yǒu yìcháng, bìxū lìkè xiàng shàngjí huìbào.) — Chuyền có sự cố là phải lập tức báo cáo cấp trên ngay."
+    },
+
+    # ==================== BUỔI 2: WECHAT CÔNG XƯỞNG & NỘI QUY CHẤM CÔNG (18 TỪ) ====================
+    {
+        "id": 27, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "工作群", "pinyin": "gōngzuò qún", "meaning": "nhóm làm việc (WeChat/Zalo tác nghiệp)",
+        "collocations": ["生产工作群 (shēngchǎn gōngzuò qún) — nhóm làm việc sản xuất", "加入工作群 (jiārù gōngzuò qún) — vào nhóm làm việc", "工作群通知 (gōngzuò qún tōngzhī) — thông báo trong nhóm"],
+        "example": "所有生产指令和加班通知都会第一时间发在工作群里。(Suǒyǒu shēngchǎn zhǐlìng hé jiābān tōngzhī dōu huì dì-yī shíjiān fā zài gōngzuò qún lǐ.) — Mọi chỉ thị sản xuất và thông báo tăng ca đều sẽ gửi vào nhóm làm việc trước tiên."
+    },
+    {
+        "id": 28, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "马上处理", "pinyin": "mǎshàng chǔlǐ", "meaning": "xử lý ngay lập tức (không trì hoãn)",
+        "collocations": ["马上跟进 (mǎshàng gēnjìn) — bám sát ngay", "马上核实 (mǎshàng héshí) — xác minh lại ngay", "立即安排 (lìjí ānpái) — bố trí làm ngay"],
+        "example": "2号线模具卡住了，收到，我马上处理！(Èr hào xiàn mújù kǎzhù le, shōudào, wǒ mǎshàng chǔlǐ!) — Khuôn chuyền 2 bị kẹt rồi, đã nhận tin, em đi xử lý ngay!"
+    },
+    {
+        "id": 29, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "发群里", "pinyin": "fā qún lǐ", "meaning": "gửi vào trong nhóm làm việc",
+        "collocations": ["已发群里 (yǐ fā qún lǐ) — đã gửi vào nhóm rồi", "照片已发群里 (zhàopiàn yǐ fā qún lǐ) — ảnh đã gửi nhóm", "文件已发群里 (wénjiàn yǐ fā qún lǐ) — tệp đã gửi nhóm"],
+        "example": "今天的生产日报表已发群里，请主管查阅。(Jīntiān de shēngchǎn rì bàobiǎo yǐ fā qún lǐ, qǐng zhǔguǎn cháyuè.) — Báo cáo sản xuất ngày hôm nay đã gửi nhóm, mời chủ quản duyệt."
+    },
+    {
+        "id": 30, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "麻烦核对", "pinyin": "máfan héduì", "meaning": "phiền đối chiếu giúp (số liệu, tồn kho)",
+        "collocations": ["核对库存 (héduì kùcún) — đối chiếu tồn kho", "核对数量 (héduì shùliàng) — đối chiếu số lượng", "核对账目 (héduì zhàngmù) — đối chiếu sổ sách"],
+        "example": "本周考勤表已发群里，麻烦各位组长核对一下。(Běn zhōu kǎoqín biǎo yǐ fā qún lǐ, máfan gèwèi zǔzhǎng héduì yíxià.) — Bảng chấm công tuần này đã gửi nhóm, phiền các tổ trưởng đối chiếu lại giúp."
+    },
+    {
+        "id": 31, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "请指示", "pinyin": "qǐng zhǐshì", "meaning": "xin cấp trên cho chỉ thị (sự cố vượt quyền)",
+        "collocations": ["请领导指示 (qǐng lǐngdǎo zhǐshì) — xin lãnh đạo chỉ đạo", "等候指示 (děnghòu zhǐshì) — chờ chỉ thị", "请主管批示 (qǐng zhǔguǎn pīshì) — xin chủ quản phê duyệt"],
+        "example": "目前1号线停线待料，预计延误两小时，请指示！(Mùqián yī hào xiàn tíngxiàn dàiliào, yùjì yánwù liǎng xiǎoshí, qǐng zhǐshì!) — Hiện tại chuyền 1 dừng chuyền chờ liệu, dự kiến chậm 2 tiếng, xin sếp cho chỉ thị!"
+    },
+    {
+        "id": 32, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "厂规", "pinyin": "chǎngguī", "meaning": "nội quy nhà xưởng, quy chế công ty",
+        "collocations": ["遵守厂规 (zūnshǒu chǎngguī) — tuân thủ nội quy xưởng", "违反厂规 (wéifǎn chǎngguī) — vi phạm nội quy xưởng", "厂规厂纪 (chǎngguī chǎngjì) — kỷ luật nội quy xưởng"],
+        "example": "进入工厂生产车间，所有人必须严格遵守厂规。(Jìnrù gōngchǎng shēngchǎn chējiān, suǒyǒu rén bìxū yángé zūnshǒu chǎngguī.) — Bước vào xưởng sản xuất nhà máy, tất cả mọi người bắt buộc phải tuân thủ nghiêm nội quy."
+    },
+    {
+        "id": 33, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "考勤", "pinyin": "kǎoqín", "meaning": "chấm công, theo dõi ngày công thực tế",
+        "collocations": ["考勤表 (kǎoqín biǎo) — bảng chấm công", "考勤机 (kǎoqín jī) — máy chấm công", "考勤制度 (kǎoqín zhìdù) — chế độ chấm công"],
+        "example": "人事部每月月底会统计全厂员工的考勤记录。(Rénshì bù měi yuè yuèdǐ huì tǒngjì quán chǎng yuángōng de kǎoqín jìlù.) — Phòng nhân sự cuối mỗi tháng sẽ thống kê bảng chấm công của toàn xưởng."
+    },
+    {
+        "id": 34, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "打卡", "pinyin": "dǎkǎ", "meaning": "quẹt thẻ chấm công (vân tay, khuôn mặt)",
+        "collocations": ["上班打卡 (shàngbān dǎkǎ) — quẹt thẻ vào ca", "下班打卡 (xiàbān dǎkǎ) — quẹt thẻ tan ca", "漏打卡 (lòu dǎkǎ) — quên/sót quẹt thẻ"],
+        "example": "每天上下班必须准时打卡，不能遗漏。(Měitiān shàngxiàbān bìxū zhǔnshí dǎkǎ, bùnéng yílòu.) — Mỗi ngày lên xuống ca bắt buộc phải quẹt thẻ đúng giờ, không được bỏ sót."
+    },
+    {
+        "id": 35, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "代替打卡", "pinyin": "dàitì dǎkǎ", "meaning": "quẹt thẻ hộ (gian lận chấm công)",
+        "collocations": ["严禁代替打卡 (yánjìn dàitì dǎkǎ) — nghiêm cấm quẹt thẻ hộ", "代打卡行为 (dài dǎkǎ xíngwéi) — hành vi quẹt thẻ hộ", "违规打卡 (wéiguī dǎkǎ) — quẹt thẻ vi phạm quy định"],
+        "example": "车间严禁代替打卡，如有发现一律按旷工处理并严肃罚款。(Chējiān yánjìn dàitì dǎkǎ, rú yǒu fāxiàn yílǜ àn kuànggōng chǔlǐ bìng yánsù fákuǎn.) — Phân xưởng nghiêm cấm quẹt thẻ hộ, nếu phát hiện đều xử lý nghỉ không phép và phạt tiền nghiêm khắc."
+    },
+    {
+        "id": 36, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "准时", "pinyin": "zhǔnshí", "meaning": "đúng giờ (vào ca, họp giao ban)",
+        "collocations": ["准时上班 (zhǔnshí shàngbān) — đi làm đúng giờ", "准时交货 (zhǔnshí jiāohuò) — giao hàng đúng hẹn", "准时开会 (zhǔnshí kāihuì) — họp đúng giờ"],
+        "example": "早会八点准时开始，请大家提前五分钟到场。(Zǎohuì bā diǎn zhǔnshí kāishǐ, qǐng dàjiā tíqián wǔ fēnzhōng dào chǎng.) — Họp giao ban sáng đúng 8 giờ bắt đầu, mời mọi người có mặt trước 5 phút."
+    },
+    {
+        "id": 37, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "迟到", "pinyin": "chídào", "meaning": "đi muộn, trễ giờ làm việc",
+        "collocations": ["迟到早退 (chídào zǎotuì) — đi muộn về sớm", "迟到扣钱 (chídào kòu qián) — đi muộn trừ tiền", "迟到记录 (chídào jìlù) — biên bản đi muộn"],
+        "example": "本月迟到三次以上者，取消当月全勤奖。(Běn yuè chídào sān cì yǐshàng zhě, qǔxiāo dāng yuè quánqín jiǎng.) — Người đi muộn từ 3 lần trở lên trong tháng này sẽ bị hủy tiền thưởng chuyên cần."
+    },
+    {
+        "id": 38, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "请假单", "pinyin": "qǐngjià dān", "meaning": "đơn xin nghỉ phép",
+        "collocations": ["填请假单 (tián qǐngjià dān) — điền đơn xin nghỉ", "审批请假单 (shēnpī qǐngjià dān) — duyệt đơn xin nghỉ", "请假手续 (qǐngjià shǒuxù) — thủ tục xin nghỉ phép"],
+        "example": "员工请假必须提前填写请假单并找主管签字确认。(Yuángōng qǐngjià bìxū tíqián tiánxiě qǐngjià dān bìng zhǎo zhǔguǎn qiānzì quèrèn.) — Nhân viên xin nghỉ phải điền đơn từ trước và tìm chủ quản ký xác nhận."
+    },
+    {
+        "id": 39, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "事假", "pinyin": "shìjià", "meaning": "nghỉ việc riêng (không hưởng lương)",
+        "collocations": ["请事假 (qǐng shìjià) — xin nghỉ việc riêng", "事假扣薪 (shìjià kòu xīn) — nghỉ việc riêng trừ lương", "紧急事假 (jǐnjí shìjià) — nghỉ việc riêng khẩn cấp"],
+        "example": "因为家里有急事，我想向主管请两天事假。(Yīnwèi jiālǐ yǒu jíshì, wǒ xiǎng xiàng zhǔguǎn qǐng liǎng tiān shìjià.) — Vì gia đình có việc gấp, em muốn xin chủ quản nghỉ việc riêng 2 ngày."
+    },
+    {
+        "id": 40, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "病假", "pinyin": "bìngjià", "meaning": "nghỉ ốm (có giấy chứng nhận y tế)",
+        "collocations": ["请病假 (qǐng bìngjià) — xin nghỉ ốm", "病假单 (bìngjià dān) — đơn xin nghỉ ốm", "医院证明 (yīyuàn zhèngmíng) — giấy chứng nhận bệnh viện"],
+        "example": "今天我发高烧身体不适，去医院看病想请一天病假。(Jīntiān wǒ fā gāoshāo shēntǐ bùshì, qù yīyuàn kànbìng xiǎng qǐng yì tiān bìngjià.) — Hôm nay em sốt cao không khỏe, đi viện khám nên muốn xin nghỉ ốm 1 ngày."
+    },
+    {
+        "id": 41, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "旷工", "pinyin": "kuànggōng", "meaning": "tự ý bỏ việc, nghỉ không phép",
+        "collocations": ["无故旷工 (wúgù kuànggōng) — tự ý bỏ việc không lý do", "按旷工处理 (àn kuànggōng chǔlǐ) — xử lý theo diện bỏ việc", "连续旷工 (liánxù kuànggōng) — bỏ việc liên tiếp"],
+        "example": "没经过主管批准就不来上班的，公司一律按旷工处理！(Méi jīngguò zhǔguǎn pīzhǔn jiù bù lái shàngbān de, gōngsī yílǜ àn kuànggōng chǔlǐ!) — Chưa được chủ quản duyệt mà tự ý không đi làm, công ty đều xử lý theo diện bỏ việc!"
+    },
+    {
+        "id": 42, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "罚款", "pinyin": "fákuǎn", "meaning": "phạt tiền (chế tài kinh tế do vi phạm)",
+        "collocations": ["违规罚款 (wéiguī fákuǎn) — phạt tiền do vi phạm", "罚款单 (fákuǎn dān) — biên bản phạt tiền", "通报罚款 (tōngbào fákuǎn) — thông báo phạt tiền"],
+        "example": "上班时间在车间吸烟或者睡觉，发现一次严肃罚款。(Shàngbān shíjiān zài chējiān xīyān huòzhě shuìjiào, fāxiàn yí cì yánsù fákuǎn.) — Trong giờ làm việc hút thuốc hoặc ngủ trong xưởng, phát hiện một lần phạt tiền nghiêm khắc."
+    },
+    {
+        "id": 43, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "情况说明", "pinyin": "qíngkuàng shuōmíng", "meaning": "bản giải trình sự việc (khi máy hỏng, quên quẹt)",
+        "collocations": ["写情况说明 (xiě qíngkuàng shuōmíng) — viết bản giải trình sự việc", "情况说明书 (qíngkuàng shuōmíngshū) — văn bản giải trình", "签字补卡 (qiānzì bǔ kǎ) — ký tên quẹt bù công"],
+        "example": "要是考勤机故障导致漏打卡，可以写一份情况说明找主管签字。(Yàoshi kǎoqín jī gùzhàng dǎozhì lòu dǎkǎ, kěyǐ xiě yí fèn qíngkuàng shuōmíng zhǎo zhǔguǎn qiānzì.) — Nếu máy chấm công hỏng dẫn đến quên quẹt thẻ, có thể viết bản giải trình tìm sếp ký."
+    },
+    {
+        "id": 44, "lesson": "Buổi 2: WeChat & Chấm công",
+        "word": "全勤奖", "pinyin": "quánqín jiǎng", "meaning": "tiền thưởng chuyên cần cả tháng",
+        "collocations": ["当月全勤奖 (dāngyuè quánqín jiǎng) — thưởng chuyên cần tháng này", "拿全勤奖 (ná quánqín jiǎng) — nhận thưởng chuyên cần", "扣除全勤奖 (kòuchú quánqín jiǎng) — trừ tiền thưởng chuyên cần"],
+        "example": "只要本月不迟到不旷工，就能领到全勤奖。(Zhǐyào běn yuè bù chídào bù kuànggōng, jiù néng lǐng dào quánqín jiǎng.) — Chỉ cần tháng này không đi muộn không bỏ việc thì sẽ nhận được tiền thưởng chuyên cần."
     }
 ]
 
@@ -487,6 +598,8 @@ if "card_idx" not in st.session_state:
     st.session_state.card_idx = 0
 if "student_name" not in st.session_state:
     st.session_state.student_name = ""
+if "current_scope" not in st.session_state:
+    st.session_state.current_scope = "Tất cả từ vựng (44 từ)"
 
 # STATE CHO TRẮC NGHIỆM TỪNG CÂU
 if "quiz_active_idx" not in st.session_state:
@@ -514,16 +627,35 @@ s_name = st.text_input("🌷 Họ tên học viên:", value=st.session_state.stu
 if s_name:
     st.session_state.student_name = s_name.strip()
 
-# --- 1. PHẠM VI BÀI HỌC (GỘP CHUNG) ---
-st.markdown("**Phạm vi từ vựng:**")
-scope_choice = st.radio(
+# --- 1. PHẠM VI BÀI HỌC (LỌC THEO BÀI) ---
+st.markdown("**Phạm vi từ vựng bài học:**")
+scope_options = [
+    "Tất cả từ vựng (44 từ)",
+    "Buổi 1: Sơ đồ & Bộ phận (26 từ)",
+    "Buổi 2: WeChat & Chấm công (18 từ)"
+]
+
+selected_scope = st.radio(
     "scope_radio",
-    ["Tất cả từ cốt lõi (26 từ)"],
+    scope_options,
     index=0,
     horizontal=True,
     label_visibility="collapsed"
 )
-current_vocab = VOCAB_DATA
+
+# Xử lý khi đổi phạm vi bài học
+if selected_scope != st.session_state.current_scope:
+    st.session_state.current_scope = selected_scope
+    st.session_state.card_idx = 0
+    st.session_state.quiz_list = []
+    st.rerun()
+
+if selected_scope == "Buổi 1: Sơ đồ & Bộ phận (26 từ)":
+    current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 1: Sơ đồ & Bộ phận"]
+elif selected_scope == "Buổi 2: WeChat & Chấm công (18 từ)":
+    current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 2: WeChat & Chấm công"]
+else:
+    current_vocab = VOCAB_DATA
 
 # --- 2. DÀN HÀNG NGANG: CHẾ ĐỘ LUYỆN TẬP ---
 st.markdown("**Chế độ luyện tập:**")
@@ -542,7 +674,7 @@ learned_count = len(st.session_state.learned_ids.intersection(scope_ids))
 failed_count = len(st.session_state.failed_ids.intersection(scope_ids))
 pct = int((learned_count / total_words) * 100) if total_words > 0 else 0
 
-st.markdown(f"🌸 **Tiến độ học tập:** 📚 Tổng: **{total_words}** từ | ✓ Đã thuộc: **{learned_count}/{total_words}** | ⚡ Cần ôn: **{failed_count}/{total_words}** | 🎯 Thuộc: **{pct}%**")
+st.markdown(f"🌸 **Tiến độ bài học:** 📚 Tổng: **{total_words}** từ | ✓ Đã thuộc: **{learned_count}/{total_words}** | ⚡ Cần ôn: **{failed_count}/{total_words}** | 🎯 Thuộc: **{pct}%**")
 st.progress(pct / 100)
 st.markdown("---")
 
@@ -572,7 +704,7 @@ if mode_choice == "Thẻ từ":
                 <div class="flashcard-inner">
                     <!-- MẶT TRƯỚC -->
                     <div class="flashcard-face flashcard-front">
-                        <span style="background:rgba(255, 255, 255, 0.85); color:#BE185D; padding:5px 16px; border-radius:99px; font-size:12px; font-weight:700; border: 1px solid #FBCFE8;">TỪ VỰNG #{cur_word['id']} 🌸</span>
+                        <span style="background:rgba(255, 255, 255, 0.85); color:#BE185D; padding:5px 16px; border-radius:99px; font-size:12px; font-weight:700; border: 1px solid #FBCFE8;">{cur_word['lesson']} • #{cur_word['id']} 🌸</span>
                         <div style="flex-grow:1; display:flex; flex-direction:column; justify-content:center; align-items:center;">
                             <h1 class="chinese-word">{cur_word['word']}</h1>
                             <div class="pinyin-word">{cur_word['pinyin']}</div>
@@ -620,15 +752,15 @@ if mode_choice == "Thẻ từ":
 
 # ==================== CHẾ ĐỘ 2: TRẮC NGHIỆM TỪNG CÂU ====================
 elif mode_choice == "Trắc nghiệm":
-    st.markdown("##### ✍️ Trắc nghiệm phản xạ từng câu")
+    st.markdown(f"##### ✍️ Trắc nghiệm phản xạ ({selected_scope})")
 
     if len(st.session_state.quiz_list) == 0 or st.button("🎲 Tạo bài kiểm tra mới (10 câu)"):
         sample_size = min(10, len(current_vocab))
         sampled = random.sample(current_vocab, sample_size)
         new_quiz = []
         for item in sampled:
-            wrong_pool = [w["meaning"] for w in VOCAB_DATA if w["id"] != item["id"]]
-            distractors = random.sample(wrong_pool, 3)
+            wrong_pool = list({w["meaning"] for w in VOCAB_DATA if w["meaning"] != item["meaning"]})
+            distractors = random.sample(wrong_pool, min(3, len(wrong_pool)))
             options = distractors + [item["meaning"]]
             random.shuffle(options)
             new_quiz.append({
@@ -657,7 +789,7 @@ elif mode_choice == "Trắc nghiệm":
             "time": datetime.now().strftime("%d/%m/%Y %H:%M"),
             "name": st.session_state.student_name if st.session_state.student_name else "Ẩn danh",
             "type": "Trắc nghiệm từng câu",
-            "scope": "Toàn bộ từ vựng (26)",
+            "scope": selected_scope,
             "score": f"Đạt {total_q}/{total_q} câu (Lỗi: {st.session_state.quiz_wrong_attempts})"
         })
 
@@ -710,7 +842,7 @@ elif mode_choice == "Trắc nghiệm":
 
 # ==================== CHẾ ĐỘ 3: NỐI TỪ ====================
 elif mode_choice == "Nối từ":
-    st.markdown("##### 🧩 Trò chơi Nối từ phản xạ")
+    st.markdown(f"##### 🧩 Trò chơi Nối từ phản xạ ({selected_scope})")
 
     if "match_items" not in st.session_state or st.button("🎲 Tạo ván nối từ mới"):
         sample_match = random.sample(current_vocab, min(5, len(current_vocab)))
@@ -753,13 +885,13 @@ elif mode_choice == "Nối từ":
                 "time": datetime.now().strftime("%d/%m/%Y %H:%M"),
                 "name": st.session_state.student_name if st.session_state.student_name else "Ẩn danh",
                 "type": "Nối từ",
-                "scope": "Toàn bộ từ vựng (26)",
+                "scope": selected_scope,
                 "score": f"{m_score}/{total_m} cặp"
             })
 
 # ==================== CHẾ ĐỘ 4: MỤC LỤC TỪ (CARD VIEW) ====================
 elif mode_choice == "Mục lục từ":
-    st.markdown("##### 📖 Mục lục từ vựng dễ nhớ")
+    st.markdown(f"##### 📖 Mục lục từ vựng ({selected_scope})")
     search_txt = st.text_input("🔍 Tìm kiếm từ:", placeholder="Nhập Hán tự, Pinyin hoặc Tiếng Việt...")
 
     filtered = current_vocab
@@ -775,7 +907,7 @@ elif mode_choice == "Mục lục từ":
         <div class="vocab-card">
             <div class="vocab-card-header">
                 <span class="vocab-card-title">{w['word']}</span>
-                <span style="font-size:12px; background:#FFE4E6; color:#BE185D; font-weight:700; padding:4px 12px; border-radius:99px;">#{w['id']}</span>
+                <span style="font-size:12px; background:#FFE4E6; color:#BE185D; font-weight:700; padding:4px 12px; border-radius:99px;">{w['lesson']} • #{w['id']}</span>
             </div>
             <div class="vocab-card-pinyin">{w['pinyin']}</div>
             <div class="vocab-card-meaning">➔ {w['meaning']}</div>
