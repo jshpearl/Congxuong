@@ -301,7 +301,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# --- DỮ LIỆU TỔNG 44 TỪ CỐT LÕI (BUỔI 1: 26 TỪ & BUỔI 2: 18 TỪ) ---
+# --- DỮ LIỆU TỔNG 64 TỪ CỐT LÕI (BUỔI 1: 26 TỪ, BUỔI 2: 18 TỪ & BUỔI 3: 20 TỪ) ---
 VOCAB_DATA = [
     # ==================== BUỔI 1: SƠ ĐỒ & BỘ PHẬN NHÀ MÁY (26 TỪ) ====================
     {
@@ -569,6 +569,127 @@ VOCAB_DATA = [
         "word": "全勤奖", "pinyin": "quánqín jiǎng", "meaning": "tiền thưởng chuyên cần cả tháng",
         "collocations": ["当月全勤奖 (dāngyuè quánqín jiǎng) — thưởng chuyên cần tháng này", "拿全勤奖 (ná quánqín jiǎng) — nhận thưởng chuyên cần", "扣除全勤奖 (kòuchú quánqín jiǎng) — trừ tiền thưởng chuyên cần"],
         "example": "只要本月不迟到不旷工，就能领到全勤奖。(Zhǐyào běn yuè bù chídào bù kuànggōng, jiù néng lǐng dào quánqín jiǎng.) — Chỉ cần tháng này không đi muộn không bỏ việc thì sẽ nhận được tiền thưởng chuyên cần."
+    },
+    # ==================== BUỔI 3: 5S, AN TOÀN & HỌP ĐẦU CA (20 TỪ) ====================
+    {
+        "id": 45, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "整理", "pinyin": "zhěnglǐ", "meaning": "sàng lọc, thu dọn gọn lại (S1)",
+        "collocations": ["整理现场 (zhěnglǐ xiànchǎng) — sàng lọc thu dọn hiện trường", "整理文件 (zhěnglǐ wénjiàn) — sắp xếp lại tài liệu", "安排人员整理 (ānpái rényuán zhěnglǐ) — bố trí người thu dọn"],
+        "example": "放设备的地方安排人员整理一下，设备摆放得很乱。(Fàng shèbèi de dìfang ānpái rényuán zhěnglǐ yíxià, shèbèi bǎifàng de hěn luàn.) — Chỗ đặt thiết bị bố trí nhân viên thu dọn một chút, thiết bị bày đặt rất lộn xộn."
+    },
+    {
+        "id": 46, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "整顿", "pinyin": "zhěngdùn", "meaning": "sắp xếp, chấn chỉnh ngăn nắp (S2)",
+        "collocations": ["整顿车间 (zhěngdùn chējiān) — chấn chỉnh sắp xếp phân xưởng", "定位整顿 (dìngwèi zhěngdùn) — sắp xếp đúng vị trí quy định", "整齐排列 (zhěngqí páiliè) — xếp hàng ngay ngắn"],
+        "example": "整理完多余物品后，要按区域进行整顿和定位。(Zhěnglǐ wán duōyú wùpǐn hòu, yào àn qūyù jìnxíng zhěngdùn hé dìngwèi.) — Sau khi sàng lọc xong đồ thừa, phải tiến hành sắp xếp và định vị theo khu vực."
+    },
+    {
+        "id": 47, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "清扫", "pinyin": "qīngsǎo", "meaning": "quét dọn, làm sạch (S3)",
+        "collocations": ["清扫工位 (qīngsǎo gōngwèi) — quét dọn vị trí làm việc", "清扫地面 (qīngsǎo dìmiàn) — quét sạch mặt sàn", "擦干净 (cā gānjìng) — lau chùi sạch sẽ"],
+        "example": "每天下班前，作业员必须清扫自己的工位并把机器擦干净。(Měitiān xiàbān qián, zuòyèyuán bìxū qīngsǎo zìjǐ de gōngwèi bìng bǎ jīqì cā gānjìng.) — Mỗi ngày trước khi tan ca, công nhân phải quét dọn chỗ làm và lau sạch máy móc."
+    },
+    {
+        "id": 48, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "清洁", "pinyin": "qīngjié", "meaning": "sạch sẽ, duy trì vệ sinh đạt chuẩn (S4)",
+        "collocations": ["保持清洁 (bǎochí qīngjié) — giữ gìn sạch sẽ", "清洁标准 (qīngjié biāozhǔn) — tiêu chuẩn vệ sinh", "清洁度 (qīngjiédù) — độ sạch sẽ"],
+        "example": "无尘车间对环境清洁度的要求非常严格。(Wúchén chējiān duì huánjìng qīngjiédù de yāoqiú fēicháng yángé.) — Phòng sạch có yêu cầu rất nghiêm ngặt về độ sạch sẽ của môi trường."
+    },
+    {
+        "id": 49, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "素养", "pinyin": "sùyǎng", "meaning": "ý thức kỷ luật, tác phong làm việc (S5)",
+        "collocations": ["员工素养 (yuángōng sùyǎng) — tác phong/ý thức nhân viên", "职业素养 (zhíyè sùyǎng) — tác phong nghề nghiệp", "提高素养 (tígāo sùyǎng) — nâng cao ý thức kỷ luật"],
+        "example": "自觉遵守厂规、不迟到不聊天，就是良好的员工素养。(Zìjué zūnshǒu chǎngguī, bù chídào bù liáotiān, jiùshì liánghǎo de yuángōng sùyǎng.) — Tự giác tuân thủ nội quy, không đi muộn không nói chuyện, chính là ý thức tác phong tốt."
+    },
+    {
+        "id": 50, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "放回原处", "pinyin": "fàng huí yuánchù", "meaning": "đặt lại chỗ cũ",
+        "collocations": ["工具放回原处 (gōngjù fàng huí yuánchù) — đặt dụng cụ lại chỗ cũ", "用完放回原处 (yòngwán fàng huí yuánchù) — dùng xong để lại chỗ cũ", "归位放置 (guīwèi fàngzhì) — xếp về đúng vị trí"],
+        "example": "使用完后，所有工具必须放回原处！(Shǐyòng wán hòu, suǒyǒu gōngjù bìxū fàng huí yuánchù!) — Sau khi dùng xong, tất cả công cụ bắt buộc phải đặt lại chỗ cũ!"
+    },
+    {
+        "id": 51, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "收拾整齐", "pinyin": "shōushi zhěngqí", "meaning": "thu dọn gọn gàng, ngăn nắp",
+        "collocations": ["把东西收拾整齐 (bǎ dōngxi shōushi zhěngqí) — dọn đồ đạc gọn gàng", "桌面收拾整齐 (zhuōmiàn shōushi zhěngqí) — dọn mặt bàn gọn gàng", "下班前收拾 (xiàbān qián shōushi) — thu dọn trước khi tan ca"],
+        "example": "今天下午下班前要跟下属宣导好，出门前就把东西收拾整齐。(Jīntiān xiàwǔ xiàbān qián yào gēn xiàshǔ xuāndǎo hǎo, chūmén qián jiù bǎ dōngxi shōushi zhěngqí.) — Chiều nay trước khi tan ca phải phổ biến kỹ cho cấp dưới, trước khi ra về phải thu dọn đồ đạc gọn gàng."
+    },
+    {
+        "id": 52, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "劳保用品", "pinyin": "láobǎo yòngpǐn", "meaning": "đồ bảo hộ lao động",
+        "collocations": ["穿戴劳保用品 (chuāndài láobǎo yòngpǐn) — mặc/đeo đồ bảo hộ", "领取劳保用品 (lǐngqǔ láobǎo yòngpǐn) — lĩnh đồ bảo hộ", "劳保鞋 (láobǎoxié) — giày bảo hộ"],
+        "example": "进入车间之前，所有员工都必须戴好劳保用品。(Jìnrù chējiān zhīqián, suǒyǒu yuángōng dōu bìxū dài hǎo láobǎo yòngpǐn.) — Trước khi vào xưởng, tất cả nhân viên đều phải mang đầy đủ đồ bảo hộ lao động."
+    },
+    {
+        "id": 53, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "静电手环", "pinyin": "jìngdiàn shǒuhuán", "meaning": "vòng đeo tay chống tĩnh điện",
+        "collocations": ["戴静电手环 (dài jìngdiàn shǒuhuán) — đeo vòng chống tĩnh điện", "防静电 (fáng jìngdiàn) — chống tĩnh điện", "手环接地 (shǒuhuán jiēdì) — vòng tay nối đất"],
+        "example": "工人在工作中要戴静电手环，特别在工作时不能说话。(Gōngrén zài gōngzuò zhōng yào dài jìngdiàn shǒuhuán, tèbié zài gōngzuò shí bùnéng shuōhuà.) — Công nhân trong lúc làm việc phải đeo vòng chống tĩnh điện, đặc biệt lúc làm không được nói chuyện."
+    },
+    {
+        "id": 54, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "静电手套", "pinyin": "jìngdiàn shǒutào", "meaning": "găng tay chống tĩnh điện",
+        "collocations": ["戴静电手套 (dài jìngdiàn shǒutào) — đeo găng tay tĩnh điện", "静电手指套 (jìngdiàn shǒuzhǐtào) — bao ngón chống tĩnh điện", "更换手套 (gēnghuàn shǒutào) — thay găng tay"],
+        "example": "接触电子元件时，必须戴好静电手环和静电手套。(Jiēchù diànzǐ yuánjiàn shí, bìxū dài hǎo jìngdiàn shǒuhuán hé jìngdiàn shǒutào.) — Khi tiếp xúc linh kiện điện tử, bắt buộc phải đeo vòng và găng tay chống tĩnh điện."
+    },
+    {
+        "id": 55, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "消防", "pinyin": "xiāofáng", "meaning": "phòng cháy chữa cháy (PCCC)",
+        "collocations": ["消防通道 (xiāofáng tōngdào) — lối đi thoát hiểm PCCC", "消防器材 (xiāofáng qìcái) — thiết bị PCCC", "灭火器 (mièhuǒqì) — bình chữa cháy"],
+        "example": "消防通道严禁堆放货物，必须随时保持畅通。(Xiāofáng tōngdào yánjìn duīfàng huòwù, bìxū suíshí bǎochí chàngtōng.) — Lối đi PCCC nghiêm cấm chất đống hàng hóa, phải luôn giữ thông thoáng."
+    },
+    {
+        "id": 56, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "禁止吸烟", "pinyin": "jìnzhǐ xīyān", "meaning": "cấm hút thuốc",
+        "collocations": ["车间禁止吸烟 (chējiān jìnzhǐ xīyān) — xưởng cấm hút thuốc", "严禁吸烟 (yánjìn xīyān) — nghiêm cấm hút thuốc", "吸烟区 (xīyānqū) — khu vực hút thuốc"],
+        "example": "车间里禁止吸烟，违者一律严肃罚款！(Chējiān lǐ jìnzhǐ xīyān, wéizhě yílǜ yánsù fákuǎn!) — Trong phân xưởng cấm hút thuốc, người vi phạm đều bị phạt tiền nghiêm khắc!"
+    },
+    {
+        "id": 57, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "早会", "pinyin": "zǎohuì", "meaning": "họp giao ban đầu ca sáng",
+        "collocations": ["开早会 (kāi zǎohuì) — họp đầu ca sáng", "准时参加早会 (zhǔnshí cānjiā zǎohuì) — dự họp sáng đúng giờ", "早会总结 (zǎohuì zǒngjié) — tổng kết trong buổi họp sáng"],
+        "example": "早会是定的每天八点开会，需要准时参与。(Zǎohuì shì dìng de měitiān bā diǎn kāihuì, xūyào zhǔnshí cānyù.) — Họp sáng cố định 8 giờ mỗi ngày, cần tham gia đúng giờ."
+    },
+    {
+        "id": 58, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "例会", "pinyin": "lìhuì", "meaning": "họp định kỳ (họp tuần, họp tháng)",
+        "collocations": ["开例会 (kāi lìhuì) — họp định kỳ", "每周例会 (měi zhōu lìhuì) — họp định kỳ hàng tuần", "会议室开会 (huìyìshì kāihuì) — họp tại phòng họp"],
+        "example": "今天下午两点在会议室开部门例会，请大家准时到场。(Jīntiān xiàwǔ liǎng diǎn zài huìyìshì kāi bùmén lìhuì, qǐng dàjiā zhǔnshí dàochǎng.) — Chiều nay 2 giờ họp định kỳ bộ phận tại phòng họp, mời mọi người có mặt đúng giờ."
+    },
+    {
+        "id": 59, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "汇报", "pinyin": "huìbào", "meaning": "báo cáo lên cấp trên",
+        "collocations": ["向上级汇报 (xiàng shàngjí huìbào) — báo cáo cấp trên", "汇报工作 (huìbào gōngzuò) — báo cáo công việc", "汇报进度 (huìbào jìndù) — báo cáo tiến độ"],
+        "example": "如果有任何生产异常，必须立刻向主管汇报。(Rúguǒ yǒu rènhé shēngchǎn yìcháng, bìxū lìkè xiàng zhǔguǎn huìbào.) — Nếu có bất kỳ bất thường sản xuất nào, phải lập tức báo cáo cho chủ quản."
+    },
+    {
+        "id": 60, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "检讨", "pinyin": "jiǎntǎo", "meaning": "kiểm điểm, rà soát tìm nguyên nhân lỗi",
+        "collocations": ["检讨各线 (jiǎntǎo gè xiàn) — rà soát kiểm điểm các chuyền", "检讨改善 (jiǎntǎo gǎishàn) — kiểm điểm và cải thiện", "主动检讨 (zhǔdòng jiǎntǎo) — chủ động rà soát"],
+        "example": "老板说我们有很多问题，所以今天要检讨一下各部门的进度。(Lǎobǎn shuō wǒmen yǒu hěn duō wèntí, suǒyǐ jīntiān yào jiǎntǎo yíxià gè bùmén de jìndù.) — Sếp nói chúng ta có nhiều vấn đề, nên hôm nay phải rà soát kiểm điểm tiến độ các bộ phận."
+    },
+    {
+        "id": 61, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "签核", "pinyin": "qiānhé", "meaning": "ký duyệt, phê chuẩn hồ sơ",
+        "collocations": ["主管签核 (zhǔguǎn qiānhé) — chủ quản ký duyệt", "帮我签核 (bāng wǒ qiānhé) — ký duyệt giúp tôi", "签核文件 (qiānhé wénjiàn) — ký duyệt văn bản"],
+        "example": "下周老板去出差，需要签核的文件请您今天帮我签核。(Xià zhōu lǎobǎn qù chūchāi, xūyào qiānhé de wénjiàn qǐng nín jīntiān bāng wǒ qiānhé.) — Tuần sau sếp đi công tác, tài liệu cần duyệt mời ngài hôm nay ký duyệt giúp em."
+    },
+    {
+        "id": 62, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "整改", "pinyin": "zhěnggǎi", "meaning": "chấn chỉnh, khắc phục điểm sai",
+        "collocations": ["立即整改 (lìjí zhěnggǎi) — khắc phục ngay lập tức", "整改状况 (zhěnggǎi zhuàngkuàng) — tình trạng khắc phục", "回复整改 (huífù zhěnggǎi) — báo cáo kết quả khắc phục"],
+        "example": "针对群里发的4个5S问题点，麻烦在工作群里回复整改状况。(Zhēnduì qún lǐ fā de sì gè 5S wèntí diǎn, máfan zài gōngzuò qún lǐ huífù zhěnggǎi zhuàngkuàng.) — Đối với 4 điểm vấn đề 5S gửi trong nhóm, phiền trả lời tình trạng khắc phục trong nhóm làm việc."
+    },
+    {
+        "id": 63, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "落实", "pinyin": "luòshí", "meaning": "thực hiện đến nơi đến chốn",
+        "collocations": ["落实整改 (luòshí zhěnggǎi) — thực hiện khắc phục triệt để", "落实标准 (luòshí biāozhǔn) — thực hiện đúng tiêu chuẩn", "落实到位 (luòshí dàowèi) — triển khai triệt để"],
+        "example": "安全无小事，大家要落实整改并严格执行6S标准。(Ānquán wú xiǎoshì, dàjiā yào luòshí zhěnggǎi bìng yángé zhíxíng 6S biāozhǔn.) — An toàn không có chuyện nhỏ, mọi người phải thực hiện khắc phục triệt để và chấp hành nghiêm tiêu chuẩn 6S."
+    },
+    {
+        "id": 64, "lesson": "Buổi 3: 5S, An toàn & Họp đầu ca",
+        "word": "注意安全", "pinyin": "zhùyì ānquán", "meaning": "chú ý an toàn",
+        "collocations": ["特别注意安全 (tèbié zhùyì ānquán) — đặc biệt chú ý an toàn", "安全生产 (ānquán shēngchǎn) — sản xuất an toàn", "关闭电源 (guānbì diànyuán) — tắt nguồn điện"],
+        "example": "下班前你要关闭空调、电扇、电灯，大家一定要注意安全！(Xiàbān qián nǐ yào guānbì kōngtiáo, diànshàn, diàndēng, dàjiā yídìng yào zhùyì ānquán!) — Trước khi tan ca phải tắt điều hòa, quạt điện, đèn điện, mọi người nhất định phải chú ý an toàn!"
     }
 ]
 
@@ -599,7 +720,7 @@ if "card_idx" not in st.session_state:
 if "student_name" not in st.session_state:
     st.session_state.student_name = ""
 if "current_scope" not in st.session_state:
-    st.session_state.current_scope = "Tất cả từ vựng (44 từ)"
+    st.session_state.current_scope = "Tất cả từ vựng (64 từ)"
 
 # STATE CHO TRẮC NGHIỆM TỪNG CÂU
 if "quiz_active_idx" not in st.session_state:
@@ -630,9 +751,10 @@ if s_name:
 # --- 1. PHẠM VI BÀI HỌC (LỌC THEO BÀI) ---
 st.markdown("**Phạm vi từ vựng bài học:**")
 scope_options = [
-    "Tất cả từ vựng (44 từ)",
+    "Tất cả từ vựng (64 từ)",
     "Buổi 1: Sơ đồ & Bộ phận (26 từ)",
-    "Buổi 2: WeChat & Chấm công (18 từ)"
+    "Buổi 2: WeChat & Chấm công (18 từ)",
+    "Buổi 3: 5S, An toàn & Họp đầu ca (20 từ)"
 ]
 
 selected_scope = st.radio(
@@ -648,12 +770,16 @@ if selected_scope != st.session_state.current_scope:
     st.session_state.current_scope = selected_scope
     st.session_state.card_idx = 0
     st.session_state.quiz_list = []
+    if "match_items" in st.session_state:
+        del st.session_state["match_items"]
     st.rerun()
 
 if selected_scope == "Buổi 1: Sơ đồ & Bộ phận (26 từ)":
     current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 1: Sơ đồ & Bộ phận"]
 elif selected_scope == "Buổi 2: WeChat & Chấm công (18 từ)":
     current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 2: WeChat & Chấm công"]
+elif selected_scope == "Buổi 3: 5S, An toàn & Họp đầu ca (20 từ)":
+    current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 3: 5S, An toàn & Họp đầu ca"]
 else:
     current_vocab = VOCAB_DATA
 
