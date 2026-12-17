@@ -301,7 +301,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# --- DỮ LIỆU TỔNG 64 TỪ CỐT LÕI (BUỔI 1: 26 TỪ, BUỔI 2: 18 TỪ & BUỔI 3: 20 TỪ) ---
+# --- DỮ LIỆU TỔNG 132 TỪ CỐT LÕI (BUỔI 1 -> BUỔI 7) ---
 VOCAB_DATA = [
     # ==================== BUỔI 1: SƠ ĐỒ & BỘ PHẬN NHÀ MÁY (26 TỪ) ====================
     {
@@ -690,7 +690,419 @@ VOCAB_DATA = [
         "word": "注意安全", "pinyin": "zhùyì ānquán", "meaning": "chú ý an toàn",
         "collocations": ["特别注意安全 (tèbié zhùyì ānquán) — đặc biệt chú ý an toàn", "安全生产 (ānquán shēngchǎn) — sản xuất an toàn", "关闭电源 (guānbì diànyuán) — tắt nguồn điện"],
         "example": "下班前你要关闭空调、电扇、电灯，大家一定要注意安全！(Xiàbān qián nǐ yào guānbì kōngtiáo, diànshàn, diàndēng, dàjiā yídìng yào zhùyì ānquán!) — Trước khi tan ca phải tắt điều hòa, quạt điện, đèn điện, mọi người nhất định phải chú ý an toàn!"
-    }
+    },
+    # ==================== BUỔI 4: BẢNG BOM & ĐỐI CHIẾU VẬT TƯ (22 TỪ) ====================
+    {
+        "id": 65, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "物料清单", "pinyin": "wùliào qīngdān", "meaning": "Bảng định mức nguyên vật liệu (BOM)",
+        "collocations": ["核对物料清单 (héduì wùliào qīngdān) — đối chiếu bảng BOM", "新版物料清单 (xīnbǎn wùliào qīngdān) — bảng BOM phiên bản mới", "按物料清单备料 (àn wùliào qīngdān bèiliào) — soạn liệu theo bảng BOM"],
+        "example": "上线前一定要再核对一次最新的物料清单。 (Shàngxiàn qián yīdìng yào zài héduì yīcì zuìxīn de wùliào qīngdān.) — Trước khi lên chuyền nhất định phải đối chiếu lại một lần bảng BOM mới nhất."
+    },
+    {
+        "id": 66, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "主料", "pinyin": "zhǔliào", "meaning": "Nguyên liệu chính",
+        "collocations": ["主料库存 (zhǔliào kùcún) — tồn kho nguyên liệu chính", "缺少主料 (quēshǎo zhǔliào) — thiếu nguyên liệu chính", "主料批次 (zhǔliào pīcì) — lô nguyên liệu chính"],
+        "example": "这批订单的主料是进口ABS塑胶粒。 (Zhè pī dìngdān de zhǔliào shì jìnkǒu ABS sùjiāolì.) — Nguyên liệu chính của lô đơn hàng này là hạt nhựa ABS nhập khẩu."
+    },
+    {
+        "id": 67, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "辅料", "pinyin": "fǔliào", "meaning": "Phụ liệu",
+        "collocations": ["领用辅料 (lǐngyòng fǔliào) — lĩnh dùng phụ liệu", "辅料清单 (fǔliào qīngdān) — danh sách phụ liệu", "催促辅料 (cuīcù fǔliào) — hối phụ liệu"],
+        "example": "主料已经齐了，只差几种辅料还没入库。 (Zhǔliào yǐjīng qíle, zhǐ chà jǐ zhǒng fǔliào hái méi rùkù.) — Nguyên liệu chính đã đủ rồi, chỉ thiếu vài loại phụ liệu vẫn chưa nhập kho."
+    },
+    {
+        "id": 68, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "半成品", "pinyin": "bànchéngpǐn", "meaning": "Bán thành phẩm",
+        "collocations": ["半成品仓 (bànchéngpǐn cāng) — kho bán thành phẩm", "半成品流转 (bànchéngpǐn liúzhuǎn) — luân chuyển bán thành phẩm", "半成品检验 (bànchéngpǐn jiǎnyàn) — kiểm tra bán thành phẩm"],
+        "example": "这批注塑外壳只是半成品，还要送去丝印。 (Zhè pī zhùsù wàiké zhǐshì bànchéngpǐn, hái yào sòng qù sīyìn.) — Lô vỏ ép nhựa này mới chỉ là bán thành phẩm, còn phải đưa đi in lụa nữa."
+    },
+    {
+        "id": 69, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "成品", "pinyin": "chéngpǐn", "meaning": "Thành phẩm",
+        "collocations": ["成品入库 (chéngpǐn rùkù) — nhập kho thành phẩm", "成品包装 (chéngpǐn bāozhuāng) — đóng gói thành phẩm", "成品抽检 (chéngpǐn chōujiǎn) — rút mẫu kiểm thành phẩm"],
+        "example": "测试合格的成品才能贴上标签装箱。 (Cèshì hégé de chéngpǐn cáinéng tiē shàng biāoqiān zhuāngxiāng.) — Thành phẩm test đạt chuẩn mới được dán tem đóng thùng."
+    },
+    {
+        "id": 70, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "包材", "pinyin": "bāocái", "meaning": "Vật tư bao bì / Đóng gói",
+        "collocations": ["包材规格 (bāocái guīgé) — quy cách bao bì", "包材不足 (bāocái bùzú) — thiếu vật tư bao bì", "核对包材 (héduì bāocái) — đối chiếu bao bì"],
+        "example": "成品已经做出来了，就等包材到位。 (Chéngpǐn yǐjīng zuò chūláile, jiù děng bāocái dàowèi.) — Thành phẩm đã làm xong rồi, chỉ đợi bao bì về tới nơi."
+    },
+    {
+        "id": 71, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "塑胶粒", "pinyin": "sùjiāolì", "meaning": "Hạt nhựa (nguyên liệu ép nhựa)",
+        "collocations": ["ABS塑胶粒 (ABS sùjiāolì) — hạt nhựa ABS", "烘干塑胶粒 (hōnggān sùjiāolì) — sấy khô hạt nhựa", "领塑胶粒 (lǐng sùjiāolì) — lĩnh hạt nhựa"],
+        "example": "这批塑胶粒使用前必须先烘干四个小时。 (Zhè pī sùjiāolì shǐyòng qián bìxū xiān hōnggān sì gè xiǎoshí.) — Lô hạt nhựa này trước khi dùng bắt buộc phải sấy khô 4 tiếng trước."
+    },
+    {
+        "id": 72, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "电路板", "pinyin": "diànlùbǎn", "meaning": "Bo mạch điện tử (PCB)",
+        "collocations": ["焊接电路板 (hànjiē diànlùbǎn) — hàn bo mạch", "双面电路板 (shuāngmiàn diànlùbǎn) — bo mạch hai mặt", "电路板不良 (diànlùbǎn bùliáng) — lỗi bo mạch"],
+        "example": "拿电路板的时候必须戴防静电手套。 (Ná diànlùbǎn de shíhou bìxū dài fáng jìngdiàn shǒutào.) — Khi cầm bo mạch điện tử bắt buộc phải đeo găng tay chống tĩnh điện."
+    },
+    {
+        "id": 73, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "外壳", "pinyin": "wàiké", "meaning": "Vỏ ngoài (vỏ nhựa / vỏ thiết bị)",
+        "collocations": ["塑胶外壳 (sùjiāo wàiké) — vỏ nhựa", "外壳刮伤 (wàiké guāshāng) — vỏ bị trầy xước", "组装外壳 (zǔzhuāng wàiké) — lắp ráp vỏ ngoài"],
+        "example": "注塑车间的这批外壳表面不能有刮伤。 (Zhùsù chējiān de zhè pī wàiké biǎomiàn bù néng yǒu guāshāng.) — Lô vỏ ngoài này của xưởng ép nhựa trên bề mặt không được phép có vết trầy."
+    },
+    {
+        "id": 74, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "螺丝", "pinyin": "luósī", "meaning": "Ốc vít",
+        "collocations": ["拧螺丝 (nǐng luósī) — vặn ốc vít", "自攻螺丝 (zìgōng luósī) — vít tự khoan", "螺丝松动 (luósī sōngdòng) — ốc vít bị lỏng"],
+        "example": "每台成品需要四颗M3规格的螺丝。 (Měi tái chéngpǐn xūyào sì kē M3 guīgé de luósī.) — Mỗi sản phẩm hoàn thiện cần 4 con ốc vít quy cách M3."
+    },
+    {
+        "id": 75, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "标签", "pinyin": "biāoqiān", "meaning": "Tem nhãn",
+        "collocations": ["贴标签 (tiē biāoqiān) — dán tem nhãn", "条形码标签 (tiáoxíngmǎ biāoqiān) — tem mã vạch", "漏贴标签 (lòu tiē biāoqiān) — dán thiếu tem"],
+        "example": "产品标签上的物料编码印错了，马上停贴！ (Chǎnpǐn biāoqiān shàng de wùliào biǎnmǎ yìn cuòle, mǎshàng tíng tiē!) — Mã vật tư trên tem sản phẩm in sai rồi, lập tức dừng dán ngay!"
+    },
+    {
+        "id": 76, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "纸箱", "pinyin": "zhǐxiāng", "meaning": "Thùng carton",
+        "collocations": ["纸箱规格 (zhǐxiāng guīgé) — quy cách thùng carton", "封纸箱 (fēng zhǐxiāng) — dán niêm phong thùng", "纸箱受潮 (zhǐxiāng shòucháo) — thùng carton bị ẩm"],
+        "example": "这批纸箱的硬度不够，堆高了会压塌。 (Zhè pī zhǐxiāng de yìngdù bùgòu, duīgāole huì yātā.) — Độ cứng của lô thùng carton này không đủ, xếp cao lên sẽ bị đè bẹp."
+    },
+    {
+        "id": 77, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "防静电袋", "pinyin": "fáng jìngdiàn dài", "meaning": "Túi chống tĩnh điện",
+        "collocations": ["防静电袋尺寸 (fáng jìngdiàn dài chǐcùn) — kích thước túi chống tĩnh điện", "透明防静电袋 (tòumíng fáng jìngdiàn dài) — túi chống tĩnh điện trong suốt", "套防静电袋 (tào fáng jìngdiàn dài) — lồng túi chống tĩnh điện"],
+        "example": "所有电路板成品出货前必须装入防静电袋。 (Suǒyǒu diànlùbǎn chéngpǐn chūhuò qián bìxū zhuāngrù fáng jìngdiàn dài.) — Tất cả thành phẩm bo mạch trước khi xuất hàng đều phải cho vào túi chống tĩnh điện."
+    },
+    {
+        "id": 78, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "物料编码", "pinyin": "wùliào biǎnmǎ", "meaning": "Mã vật tư / Mã liệu",
+        "collocations": ["核对物料编码 (héduì wùliào biǎnmǎ) — đối chiếu mã vật tư", "物料编码错误 (wùliào biǎnmǎ cuòwù) — sai mã vật tư", "录入物料编码 (lùrù wùliào biǎnmǎ) — nhập mã vật tư"],
+        "example": "两个外壳看起来一样，但物料编码完全不同。 (Liǎng gè wàiké kàn qǐlái yīyàng, dàn wùliào biǎnmǎ wánquán bùtóng.) — Hai cái vỏ nhìn giống nhau, nhưng mã vật tư hoàn toàn khác nhau."
+    },
+    {
+        "id": 79, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "规格", "pinyin": "guīgé", "meaning": "Quy cách / Thông số kích thước",
+        "collocations": ["规格不符 (guīgé bùfú) — sai quy cách", "规格型号 (guīgé xínghào) — quy cách mẫu mã", "按规格采购 (àn guīgé cǎigòu) — thu mua đúng quy cách"],
+        "example": "这批包材的实物规格和图纸要求不一样。 (Zhè pī bāocái de shíwù guīgé hé túzhǐ yāoqiú bù yīyàng.) — Quy cách thực tế của lô bao bì này không giống với yêu cầu bản vẽ."
+    },
+    {
+        "id": 80, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "用量", "pinyin": "yòngliàng", "meaning": "Định mức sử dụng / Lượng dùng",
+        "collocations": ["标准用量 (biāozhǔn yòngliàng) — định mức tiêu chuẩn", "实际用量 (shíjì yòngliàng) — lượng dùng thực tế", "超出用量 (chāochū yòngliàng) — vượt quá định mức"],
+        "example": "BOM表上的单件用量是45克塑胶粒。 (BOM biǎo shàng de dānjiàn yòngliàng shì sìshíwǔ kè sùjiāolì.) — Định mức cho mỗi sản phẩm trên bảng BOM là 45 gram hạt nhựa."
+    },
+    {
+        "id": 81, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "损耗率", "pinyin": "sǔnhàolǜ", "meaning": "Tỷ lệ hao hụt",
+        "collocations": ["控制损耗率 (kòngzhì sǔnhàolǜ) — kiểm soát tỷ lệ hao hụt", "正常损耗率 (zhèngcháng sǔnhàolǜ) — tỷ lệ hao hụt bình thường", "降低损耗率 (jiàngdī sǔnhàolǜ) — giảm tỷ lệ hao hụt"],
+        "example": "注塑开机调试时废料多，损耗率按3%计算。 (Zhùsù kāijī tiáoshì shí fèiliào duō, sǔnhàolǜ àn bǎifēnzhī sān jìsuàn.) — Khi mở máy ép nhựa chỉnh máy phế liệu nhiều, tỷ lệ hao hụt tính theo 3%."
+    },
+    {
+        "id": 82, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "核对", "pinyin": "héduì", "meaning": "Đối chiếu, kiểm tra lại",
+        "collocations": ["核对实物 (héduì shíwù) — đối chiếu hàng thực tế", "核对数量 (héduì shùliàng) — đối chiếu số lượng", "核对无误 (héduì wúwù) — đối chiếu không có sai sót"],
+        "example": "发料之前请跟单员核对一下物料编码。 (Fāliào zhīqián qǐng gēndānyuán héduì yīxià wùliào biǎnmǎ.) — Trước khi phát liệu nhờ nhân viên theo đơn đối chiếu lại mã vật tư."
+    },
+    {
+        "id": 83, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "实物", "pinyin": "shíwù", "meaning": "Hàng thực tế / Mẫu vật thực tế",
+        "collocations": ["实物与BOM不符 (shíwù yǔ BOM bùfú) — vật thực tế không khớp BOM", "看实物样品 (kàn shíwù yàngpǐn) — xem mẫu vật thực tế", "实物盘点 (shíwù pándiǎn) — kiểm kê hàng thực tế"],
+        "example": "光看照片不行，我要拿实物到现场比对。 (Guāng kàn zhàopiàn bùxíng, wǒ yào ná shíwù dào xiànchǎng bǐduì.) — Chỉ xem ảnh không được, tôi phải cầm hàng thực tế ra hiện trường so sánh."
+    },
+    {
+        "id": 84, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "不符", "pinyin": "bùfú", "meaning": "Không khớp, không đúng với chứng từ",
+        "collocations": ["账实不符 (zhàngshí bùfú) — sổ sách và thực tế không khớp", "规格不符 (guīgé bùfú) — quy cách không khớp", "数量不符 (shùliàng bùfú) — số lượng không khớp"],
+        "example": "这批纸箱的尺寸和BOM表要求不符，不能入库。 (Zhè pī zhǐxiāng de chǐcùn hé BOM biǎo yāoqiú bùfú, bù néng rùkù.) — Kích thước của lô thùng carton này không khớp yêu cầu bảng BOM, không thể nhập kho."
+    },
+    {
+        "id": 85, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "领料单", "pinyin": "lǐngliàodān", "meaning": "Phiếu lĩnh vật tư",
+        "collocations": ["开领料单 (kāi lǐngliàodān) — lập phiếu lĩnh liệu", "补领料单 (bǔ lǐngliàodān) — phiếu lĩnh bù liệu", "签领料单 (qiān lǐngliàodān) — ký phiếu lĩnh liệu"],
+        "example": "没有主管签字的领料单，仓库不能发料。 (Méiyǒu zhǔguǎn qiānzì de lǐngliàodān, cāngkù bù néng fāliào.) — Phiếu lĩnh liệu không có chữ ký của chủ quản thì kho không thể phát liệu."
+    },
+    {
+        "id": 86, "lesson": "Buổi 4: Bảng BOM & Vật tư",
+        "word": "停线待料", "pinyin": "tíngxiàn dàiliào", "meaning": "Dừng chuyền chờ vật tư",
+        "collocations": ["避免停线待料 (bìmiǎn tíngxiàn dàiliào) — tránh dừng chuyền chờ liệu", "造成停线待料 (zàochéng tíngxiàn dàiliào) — gây ra dừng chuyền chờ liệu", "停线待料工时 (tíngxiàn dàiliào gōngshí) — số giờ công bị dừng chuyền chờ liệu"],
+        "example": "包材再不送过来，三号组装线就要停线待料了！ (Bāocái zài bù sòng guòlái, sānhào zǔzhuāngxiàn jiù yào tíngxiàn dàiliào le!) — Bao bì mà không chuyển qua nữa là chuyền lắp ráp số 3 sắp phải dừng chuyền chờ liệu rồi!"
+    },
+    # ==================== BUỔI 5: NGHIỆP VỤ KHO & FIFO (22 TỪ) ====================
+    {
+        "id": 87, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "入库单", "pinyin": "rùkù dān", "meaning": "Phiếu nhập kho",
+        "collocations": ["填写入库单 (tiánxiě rùkùdān) — Điền phiếu nhập kho", "采购入库单 (cǎigòu rùkùdān) — Phiếu nhập kho hàng mua", "核对入库单 (héduì rùkùdān) — Đối chiếu phiếu nhập kho"],
+        "example": "这批原料IQC检验合格了，仓管可以开入库单。 (Zhè pī yuánliào IQC jiǎnyàn hégé le, cāngguǎn kěyǐ kāi rùkùdān.) — Lô nguyên liệu này IQC kiểm tra đạt rồi, thủ kho có thể mở phiếu nhập kho."
+    },
+    {
+        "id": 88, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "出库单", "pinyin": "chūkù dān", "meaning": "Phiếu xuất kho",
+        "collocations": ["开出库单 (kāi chūkùdān) — Mở / lập phiếu xuất kho", "销售出库单 (xiāoshòu chūkùdān) — Phiếu xuất kho bán hàng", "出库单编号 (chūkùdān biānhào) — Số mã phiếu xuất kho"],
+        "example": "货装柜前，一定要先把出库单打印出来。 (Huò zhuāngguì qián, yídìng yào xiān bǎ chūkùdān dǎyìn chūlái.) — Trước khi đóng hàng lên container, nhất định phải in phiếu xuất kho ra trước."
+    },
+    {
+        "id": 89, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "领料单", "pinyin": "lǐngliào dān", "meaning": "Phiếu lĩnh liệu",
+        "collocations": ["生产领料单 (shēngchǎn lǐngliàodān) — Phiếu lĩnh liệu sản xuất", "按领料单发料 (àn lǐngliàodān fāliào) — Phát liệu theo phiếu lĩnh liệu", "补开领料单 (bǔkāi lǐngliàodān) — Mở bù phiếu lĩnh liệu"],
+        "example": "组装二线要开线了，快拿领料单去仓库领料。 (Zǔzhuāng èr xiàn yào kāixiàn le, kuài ná lǐngliàodān qù cāngkù lǐngliào.) — Chuyền lắp ráp 2 sắp mở chuyền rồi, mau cầm phiếu lĩnh liệu lên kho lĩnh vật tư đi."
+    },
+    {
+        "id": 90, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "退料单", "pinyin": "tuìliào dān", "meaning": "Phiếu trả liệu",
+        "collocations": ["余料退料单 (yúliào tuìliàodān) — Phiếu trả vật liệu dư", "不良品退料 (bùliángpǐn tuìliào) — Trả liệu lỗi về kho", "办理退料手续 (bànlǐ tuìliào shǒuxù) — Làm thủ tục trả liệu"],
+        "example": "这单做完了还剩三箱螺丝，开张退料单交回仓库。 (Zhè dān zuòwán le hái shèng sān xiāng luósī, kāi zhāng tuìliàodān jiāo huí cāngkù.) — Đơn này làm xong còn dư 3 thùng ốc vít, mở một phiếu trả liệu giao lại cho kho nhé."
+    },
+    {
+        "id": 91, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "先进先出", "pinyin": "xiānjìn xiānchū", "meaning": "Nhập trước xuất trước (FIFO)",
+        "collocations": ["严格执行先进先出 (yángé zhíxíng xiānjìn xiānchū) — Thực hiện nghiêm ngặt FIFO", "按先进先出原则 (àn xiānjìn xiānchū yuánzé) — Theo nguyên tắc FIFO", "违反先进先出 (wéifǎn xiānjìn xiānchū) — Vi phạm quy tắc FIFO"],
+        "example": "发料时必须按先进先出，先拿上个月的老批次。 (Fāliào shí bìxū àn xiānjìn xiānchū, xiān ná shàng ge yuè de lǎo pīcì.) — Khi phát liệu bắt buộc phải theo FIFO, lấy lô cũ tháng trước ra trước."
+    },
+    {
+        "id": 92, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "备料", "pinyin": "bèiliào", "meaning": "Chuẩn bị liệu / Soạn liệu",
+        "collocations": ["提前备料 (tíqián bèiliào) — Soạn liệu trước", "备料区 (bèiliào qū) — Khu vực tập kết soạn liệu", "备料完成 (bèiliào wánchéng) — Đã chuẩn bị liệu xong"],
+        "example": "明天早班要换线，今天下班前请先把材料备好。 (Míngtiān zǎobān yào huànxiàn, jīntiān xiàbān qián qǐng xiān bǎ cáiliào bèihǎo.) — Ca sáng mai phải đổi mã chuyền, trước khi tan ca hôm nay nhờ chuẩn bị sẵn vật liệu trước."
+    },
+    {
+        "id": 93, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "核对", "pinyin": "héduì", "meaning": "Đối chiếu / Kiểm tra lại",
+        "collocations": ["核对数量 (héduì shùliàng) — Đối chiếu số lượng", "麻烦核对一下 (máfan héduì yíxià) — Nhờ đối chiếu giúp một chút", "核对无误 (héduì wúwù) — Đối chiếu không có sai sót"],
+        "example": "签字之前，请先核对清楚物料编码和数量。 (Qiānzì zhīqián, qǐng xiān héduì qīngchu wùliào biānmǎ hé shùliàng.) — Trước khi ký tên, vui lòng đối chiếu rõ mã vật liệu và số lượng trước đã."
+    },
+    {
+        "id": 94, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "物料编码", "pinyin": "wùliào biānmǎ", "meaning": "Mã vật liệu",
+        "collocations": ["核对物料编码 (héduì wùliào biānmǎ) — Đối chiếu mã vật liệu", "物料编码错误 (wùliào biānmǎ cuòwù) — Sai mã vật liệu", "扫描物料编码 (sǎomiáo wùliào biānmǎ) — Quét mã vật liệu"],
+        "example": "这两个螺丝长得很像，一定要看物料编码区分。 (Zhè liǎng gè luósī zhǎng de hěn xiàng, yídìng yào kàn wùliào biānmǎ qūfēn.) — Hai loại ốc vít này trông rất giống nhau, nhất định phải xem mã vật liệu để phân biệt."
+    },
+    {
+        "id": 95, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "规格", "pinyin": "guīgé", "meaning": "Quy cách / Kích thước chuẩn",
+        "collocations": ["规格型号 (guīgé xínghào) — Quy cách & Model", "装箱规格 (zhuāngxiāng guīgé) — Quy cách đóng thùng", "规格不符 (guīgé bùfú) — Không khớp quy cách"],
+        "example": "请看清楚规格型号，我们要的是M2乘6毫米的。 (Qǐng kàn qīngchu guīgé xínghào, wǒmen yào de shì M2 chéng 6 háomǐ de.) — Vui lòng nhìn rõ quy cách model, loại chúng tôi cần là M2 nhân 6mm."
+    },
+    {
+        "id": 96, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "批次", "pinyin": "pīcì", "meaning": "Số lô / Đợt hàng",
+        "collocations": ["批次号 (pīcì hào) — Số lô hàng", "按批次管理 (àn pīcì guǎnlǐ) — Quản lý theo lô", "老批次 / 新批次 (lǎo pīcì / xīn pīcì) — Lô cũ / Lô mới"],
+        "example": "不同批次的外壳不要混在一起使用。 (Bùtóng pīcì de wàiké búyào hùn zài yìqǐ shǐyòng.) — Vỏ nhựa khác lô thì đừng trộn lẫn vào nhau để sử dụng."
+    },
+    {
+        "id": 97, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "账面库存", "pinyin": "zhàngmiàn kùcún", "meaning": "Tồn kho trên sổ sách",
+        "collocations": ["查账面库存 (chá zhàngmiàn kùcún) — Tra tồn kho trên sổ", "账面库存不足 (zhàngmiàn kùcún bùzú) — Tồn kho sổ sách không đủ", "系统账面数 (xìtǒng zhàngmiàn shù) — Số liệu sổ sách hệ thống"],
+        "example": "我看系统里的账面库存还有五百个，怎么会不够？ (Wǒ kàn xìtǒng lǐ de zhàngmiàn kùcún hái yǒu wǔbǎi gè, zěnme huì búgòu?) — Tôi thấy tồn kho sổ sách trên hệ thống vẫn còn 500 cái, sao lại không đủ được?"
+    },
+    {
+        "id": 98, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "实际库存", "pinyin": "shíjì kùcún", "meaning": "Tồn kho thực tế",
+        "collocations": ["盘点实际库存 (pándiǎn shíjì kùcún) — Kiểm kê tồn kho thực tế", "以实际库存为准 (yǐ shíjì kùcún wéi zhǔn) — Lấy tồn kho thực tế làm chuẩn", "实际库存告急 (shíjì kùcún gàojí) — Tồn kho thực tế báo động"],
+        "example": "我已经去货架数过了，实际库存只有一百四十个。 (Wǒ yǐjīng qù huòjià shǔguò le, shíjì kùcún zhǐ yǒu yìbǎi sìshí gè.) — Tôi đã ra giá kệ đếm rồi, tồn kho thực tế chỉ có 140 cái thôi."
+    },
+    {
+        "id": 99, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "账实不符", "pinyin": "zhàng shí bùfú", "meaning": "Lệch sổ sách và thực tế",
+        "collocations": ["出现账实不符 (chūxiàn zhàng shí bùfú) — Xuất hiện lệch sổ sách thực tế", "查明账实不符的原因 (chámíng zhàng shí bùfú de yuányīn) — Làm rõ nguyên nhân lệch tồn", "避免账实不符 (bìmiǎn zhàng shí bùfú) — Tránh lệch sổ sách và thực tế"],
+        "example": "这次盘点发现有三个物料编码账实不符。 (Zhè cì pándiǎn fāxiàn yǒu sān gè wùliào biānmǎ zhàng shí bùfú.) — Đợt kiểm kê lần này phát hiện có 3 mã vật liệu bị lệch giữa sổ sách và thực tế."
+    },
+    {
+        "id": 100, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "盘点", "pinyin": "pándiǎn", "meaning": "Kiểm kê kho",
+        "collocations": ["月底盘点 (yuèdǐ pándiǎn) — Kiểm kê cuối tháng", "盘点差异 (pándiǎn chāyì) — Chênh lệch kiểm kê", "抽盘 / 全盘 (chōupán / quánpán) — Kiểm kê rút mẫu / Kiểm toàn bộ"],
+        "example": "月底要进行大盘点，今天所有单据都要结清。 (Yuèdǐ yào jìnxíng dà pándiǎn, jīntiān suǒyǒu dānjù dōu yào jiéqīng.) — Cuối tháng sẽ tổng kiểm kê, hôm nay tất cả chứng từ đều phải chốt sạch."
+    },
+    {
+        "id": 101, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "损耗", "pinyin": "sǔnhào", "meaning": "Hao hụt",
+        "collocations": ["正常损耗 (zhèngcháng sǔnhào) — Hao hụt định mức thông thường", "降低损耗 (jiàngdī sǔnhào) — Giảm thiểu hao hụt", "损耗率 (sǔnhào lǜ) — Tỷ lệ hao hụt"],
+        "example": "这批材料在试产时损耗比较大，需要多备一点。 (Zhè pī cáiliào zài shìchǎn shí sǔnhào bǐjiào dà, xūyào duō bèi yìdiǎn.) — Lô vật liệu này lúc chạy thử hao hụt tương đối lớn, cần chuẩn bị dư ra một chút."
+    },
+    {
+        "id": 102, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "呆滞料", "pinyin": "dāizhìliào", "meaning": "Hàng tồn đọng lâu ngày",
+        "collocations": ["呆滞料处理 (dāizhìliào chǔlǐ) — Xử lý hàng tồn đọng", "消化呆滞料 (xiāohuà dāizhìliào) — Tiêu thụ / dùng bớt hàng tồn đọng", "避免产生呆滞料 (bìmiǎn chǎnshēng dāizhìliào) — Tránh phát sinh hàng tồn đọng"],
+        "example": "仓库角落堆了一批半年前的呆滞料，一直没人用。 (Cāngkù jiǎoluò duī le yì pī bànnián qián de dāizhìliào, yìzhí méirén yòng.) — Góc kho chất một đống hàng tồn đọng từ nửa năm trước, mãi không có ai dùng."
+    },
+    {
+        "id": 103, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "缺料", "pinyin": "quēliào", "meaning": "Thiếu liệu / Thiếu vật tư",
+        "collocations": ["缺料预警 (quēliào yùjǐng) — Cảnh báo thiếu liệu", "严重缺料 (yánzhòng quēliào) — Thiếu liệu nghiêm trọng", "缺料清单 (quēliào qīngdān) — Danh sách vật tư bị thiếu"],
+        "example": "今天早会重点解决二线外壳缺料的问题。 (Jīntiān zǎohuì zhòngdiǎn jiějué èr xiàn wàiké quēliào de wèntí.) — Cuộc họp đầu ca hôm nay tập trung giải quyết vấn đề thiếu vỏ nhựa ở chuyền 2."
+    },
+    {
+        "id": 104, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "停线待料", "pinyin": "tíngxiàn dàiliào", "meaning": "Dừng chuyền chờ liệu",
+        "collocations": ["避免停线待料 (bìmiǎn tíngxiàn dàiliào) — Tránh dừng chuyền chờ liệu", "导致停线待料 (dǎozhì tíngxiàn dàiliào) — Dẫn đến dừng chuyền chờ liệu", "停线待料两个小时 (tíngxiàn dàiliào liǎng gè xiǎoshí) — Dừng chuyền chờ liệu 2 tiếng"],
+        "example": "供应商要是下午不送货，二线肯定要停线待料。 (Gōngyìngshāng yàoshi xiàwǔ bú sònghuò, èr xiàn kěndìng yào tíngxiàn dàiliào.) — Nhà cung cấp mà chiều nay không giao hàng thì chuyền 2 chắc chắn phải dừng chuyền chờ liệu."
+    },
+    {
+        "id": 105, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "补料", "pinyin": "bǔliào", "meaning": "Bù liệu / Cấp bổ sung vật tư",
+        "collocations": ["申请补料 (shēnqǐng bǔliào) — Xin cấp bù vật liệu", "补料单 (bǔliàodān) — Phiếu xin bù liệu", "紧急补料 (jǐnjí bǔliào) — Bù liệu khẩn cấp"],
+        "example": "刚才实发少了两百六十个，下午货到马上给我们补料。 (Gāngcái shífā shǎo le liǎngbǎi liùshí gè, xiàwǔ huò dào mǎshàng gěi wǒmen bǔliào.) — Vừa nãy thực xuất thiếu 260 cái, chiều hàng về lập tức bù liệu cho bên tôi nhé."
+    },
+    {
+        "id": 106, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "签字", "pinyin": "qiānzì", "meaning": "Ký tên / Ký xác nhận",
+        "collocations": ["签字确认 (qiānzì quèrèn) — Ký tên xác nhận", "按实发数量签字 (àn shífā shùliàng qiānzì) — Ký theo số lượng thực phát", "找领导签字 (zhǎo lǐngdǎo qiānzì) — Tìm cấp trên ký duyệt"],
+        "example": "数量当面点清楚了，你在这里签个字吧。 (Shùliàng dāngmiàn diǎn qīngchu le, nǐ zài zhèlǐ qiān gè zì ba.) — Số lượng đã đếm rõ trước mặt rồi, bạn ký tên vào đây nhé."
+    },
+    {
+        "id": 107, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "仓管", "pinyin": "cāngguǎn", "meaning": "Thủ kho / Quản lý kho",
+        "collocations": ["仓管员 (cāngguǎn yuán) — Nhân viên thủ kho", "找仓管领料 (zhǎo cāngguǎn lǐngliào) — Tìm thủ kho để lĩnh liệu", "仓管签字 (cāngguǎn qiānzì) — Thủ kho ký tên"],
+        "example": "有新物料进厂，先通知IQC检验，再找仓管安排入库。 (Yǒu xīn wùliào jìnchǎng, xiān tōngzhī IQC jiǎnyàn, zài zhǎo cāngguǎn ānpái rùkù.) — Có vật liệu mới vào xưởng thì báo IQC kiểm tra trước, rồi tìm thủ kho sắp xếp nhập kho."
+    },
+    {
+        "id": 108, "lesson": "Buổi 5: Nghiệp vụ Kho & FIFO",
+        "word": "库存", "pinyin": "kùcún", "meaning": "Tồn kho",
+        "collocations": ["安全库存 (ānquán kùcún) — Tồn kho an toàn", "库存不足 (kùcún bùzú) — Tồn kho không đủ", "清查库存 (qīngchá kùcún) — Rà soát tồn kho"],
+        "example": "这颗芯片已经低于安全库存了，要马上下单。 (Zhè kē xīnpiàn yǐjīng dīyú ānquán kùcún le, yào mǎshàng xiàdān.) — Con chip này đã xuống dưới mức tồn kho an toàn rồi, phải đặt hàng ngay."
+    },
+    # ==================== BUỔI 6: KIỂM KÊ KHO & CẢNH BÁO THIẾU LIỆU (12 TỪ) ====================
+    {
+        "id": 109, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "盘点", "pinyin": "pándiǎn", "meaning": "Kiểm kê (kho)",
+        "collocations": ["定期盘点 (dìngqī pándiǎn) — Kiểm kê định kỳ", "月底盘点 (yuèdǐ pándiǎn) — Kiểm kê cuối tháng", "盘点表 (pándiǎn biǎo) — Bảng kiểm kê", "盘亏 / 盘盈 (pánkuī / pányíng) — Kiểm kê thiếu / Kiểm kê thừa"],
+        "example": "今天月底盘点，仓库这边先暂停发料两个小时。 (Jīntiān yuèdǐ pándiǎn, cāngkù zhèbiān xiān zàntíng fāliào liǎng gè xiǎoshí.) — Hôm nay kiểm kê cuối tháng, bên kho tạm dừng phát liệu hai tiếng."
+    },
+    {
+        "id": 110, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "账面库存", "pinyin": "zhàngmiàn kùcún", "meaning": "Tồn kho trên sổ sách / hệ thống",
+        "collocations": ["核对账面库存 (héduì zhàngmiàn kùcún) — Đối chiếu tồn kho sổ sách", "系统账面库存 (xìtǒng zhàngmiàn kùcún) — Tồn kho trên hệ thống", "账面库存不足 (zhàngmiàn kùcún bùzú) — Tồn kho sổ sách không đủ"],
+        "example": "系统里的账面库存显示还有五百个，但货架上没这么多。 (Xìtǒng lǐ de zhàngmiàn kùcún xiǎnshì hái yǒu wǔbǎi gè, dàn huòjià shàng méi zhème duō.) — Tồn kho trên hệ thống hiển thị vẫn còn 500 cái, nhưng trên kệ hàng không có nhiều như vậy."
+    },
+    {
+        "id": 111, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "实际库存", "pinyin": "shíjì kùcún", "meaning": "Tồn kho thực tế",
+        "collocations": ["清点实际库存 (qīngdiǎn shíjì kùcún) — Kiểm đếm tồn kho thực tế", "实际库存数量 (shíjì kùcún shùliàng) — Số lượng tồn kho thực tế", "以实际库存为准 (yǐ shíjì kùcún wéizhǔn) — Lấy tồn kho thực tế làm chuẩn"],
+        "example": "我刚去库区数了一遍，实际库存只有四百一十个。 (Wǒ gāng qù kùqū shǔle yíbiàn, shíjì kùcún zhǐyǒu sìbǎi yīshí gè.) — Tôi vừa ra khu kho đếm lại một lượt, tồn kho thực tế chỉ có 410 cái."
+    },
+    {
+        "id": 112, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "损耗", "pinyin": "sǔnhào", "meaning": "Hao hụt, tổn hao",
+        "collocations": ["正常损耗 (zhèngcháng sǔnhào) — Hao hụt bình thường / định mức", "损耗率 (sǔnhào lǜ) — Tỷ lệ hao hụt", "损耗太大 (sǔnhào tài dà) — Hao hụt quá lớn", "控制损耗 (kòngzhì sǔnhào) — Kiểm soát hao hụt"],
+        "example": "这批胶垫在机台上的损耗有点大，所以实际数量少了很多。 (Zhè pī jiāodiàn zài jītái shàng de sǔnhào yǒudiǎn dà, suǒyǐ shíjì shùliàng shǎole hěnduō.) — Lô gioăng cao su này hao hụt trên máy hơi lớn, nên số lượng thực tế ít đi nhiều."
+    },
+    {
+        "id": 113, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "呆滞料", "pinyin": "dāizhìliào", "meaning": "Hàng tồn đọng lâu ngày, vật tư ứ đọng",
+        "collocations": ["清理呆滞料 (qīnglǐ dāizhìliào) — Xử lý / dọn dẹp hàng tồn đọng", "呆滞料清单 (dāizhìliào qīngdān) — Danh sách hàng tồn đọng", "产生呆滞料 (chǎnshēng dāizhìliào) — Phát sinh hàng tồn đọng"],
+        "example": "角落那两板旧纸箱是去年的呆滞料，不能算进这批可用库存。 (Jiǎoluò nà liǎng bǎn jiù zhǐxiāng shì qùnián de dāizhìliào, bù néng suànjìn zhè pī kěyòng kùcún.) — Hai pallet thùng carton cũ ở góc kia là hàng tồn đọng từ năm ngoái, không thể tính vào tồn kho khả dụng của lô này."
+    },
+    {
+        "id": 114, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "缺料", "pinyin": "quēliào", "meaning": "Thiếu liệu, thiếu nguyên vật liệu",
+        "collocations": ["缺料预警 (quēliào yùjǐng) — Cảnh báo thiếu liệu", "严重缺料 (yánzhòng quēliào) — Thiếu liệu nghiêm trọng", "缺料明细表 (quēliào míngxìbiǎo) — Bảng chi tiết thiếu liệu"],
+        "example": "现在二号外壳已经缺料预警了，最多只能撑到今天下午四点。 (Xiànzài èr hào wàiké yǐjīng quēliào yùjǐng le, zuìduō zhǐ néng chēng dào jīntiān xiàwǔ sì diǎn.) — Hiện tại vỏ số 2 đã vào diện cảnh báo thiếu liệu rồi, tối đa chỉ trụ được đến 4 giờ chiều nay thôi."
+    },
+    {
+        "id": 115, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "停线待料", "pinyin": "tíngxiàn dàiliào", "meaning": "Dừng chuyền chờ liệu",
+        "collocations": ["面临停线待料 (miànlín tíngxiàn dàiliào) — Đối mặt nguy cơ dừng chuyền chờ liệu", "避免停线待料 (bìmiǎn tíngxiàn dàiliào) — Tránh dừng chuyền chờ liệu", "停线待料损失 (tíngxiàn dàiliào sǔnshī) — Tổn thất do dừng chuyền chờ liệu"],
+        "example": "如果四点前新料还没到厂，二线就要停线待料了。 (Rúguǒ sì diǎn qián xīn liào hái méi dào chǎng, èr xiàn jiù yào tíngxiàn dàiliào le.) — Nếu trước 4 giờ mà liệu mới vẫn chưa về xưởng, chuyền 2 sẽ phải dừng chuyền chờ liệu đấy."
+    },
+    {
+        "id": 116, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "安全库存", "pinyin": "ānquán kùcún", "meaning": "Tồn kho an toàn",
+        "collocations": ["低于安全库存 (dīyú ānquán kùcún) — Thấp hơn mức tồn kho an toàn", "设定安全库存 (shèdìng ānquán kùcún) — Thiết lập mức tồn kho an toàn", "维持安全库存 (wéichí ānquán kùcún) — Duy trì tồn kho an toàn"],
+        "example": "这几种常用螺丝已经低于安全库存，要马上通知采购下单。 (Zhè jǐ zhǒng chángyòng luósī yǐjīng dīyú ānquán kùcún, yào mǎshàng tōngzhī cǎigòu xiàdān.) — Mấy loại ốc vít hay dùng này đã xuống dưới mức tồn kho an toàn rồi, phải báo ngay cho Thu mua lên đơn đặt hàng."
+    },
+    {
+        "id": 117, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "核对", "pinyin": "héduì", "meaning": "Đối chiếu, kiểm tra lại cho khớp",
+        "collocations": ["重新核对 (chóngxīn héduì) — Đối chiếu lại từ đầu", "核对单据 (héduì dānjù) — Đối chiếu chứng từ", "核对无误 (héduì wúwù) — Đối chiếu không sai sót"],
+        "example": "先别急着改系统，我们把这三天的领料单再核对一遍。 (Xiān bié jí zhe gǎi xìtǒng, wǒmen bǎ zhè sān tiān de lǐngliàodān zài héduì yíbiàn.) — Khoan vội sửa hệ thống, chúng ta đối chiếu lại phiếu lĩnh liệu ba ngày nay một lượt đã."
+    },
+    {
+        "id": 118, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "差异", "pinyin": "chāyì", "meaning": "Chênh lệch, sai khác",
+        "collocations": ["库存差异 (kùcún chāyì) — Chênh lệch tồn kho", "差异原因 (chāyì yuányīn) — Nguyên nhân chênh lệch", "查明差异 (chámíng chāyì) — Làm rõ chênh lệch"],
+        "example": "这批物料的库存差异有四十个，今天下班前必须查明差异原因。 (Zhè pī wùliào de kùcún chāyì yǒu sìshí gè, jīntiān xiàbān qián bìxū chámíng chāyì yuányīn.) — Chênh lệch tồn kho của lô vật tư này lên tới 40 cái, trước khi tan ca hôm nay bắt buộc phải làm rõ nguyên nhân chênh lệch."
+    },
+    {
+        "id": 119, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "补料 / 催料", "pinyin": "bǔliào / cuīliào", "meaning": "Bù liệu / Hối (giục) liệu",
+        "collocations": ["开补料单 (kāi bǔliào dān) — Lập phiếu xin bù liệu", "紧急催料 (jǐnjí cuīliào) — Hối liệu khẩn cấp", "跟进催料进度 (gēnjìn cuīliào jìndù) — Theo sát tiến độ hối liệu"],
+        "example": "损耗超标的部分要车间开补料单，同时采购这边已经在紧急催料了。 (Sǔnhào chāobiāo de bùfen yào chējiān kāi bǔliào dān, tóngshí cǎigòu zhèbiān yǐjīng zài jǐnjí cuīliào le.) — Phần hao hụt vượt định mức thì xưởng phải lập phiếu bù liệu, đồng thời bên Thu mua đã đang hối liệu khẩn cấp rồi."
+    },
+    {
+        "id": 120, "lesson": "Buổi 6: Kiểm kê & Thiếu liệu",
+        "word": "调拨", "pinyin": "diàobō", "meaning": "Điều chuyển (vật tư giữa các kho / xưởng)",
+        "collocations": ["内部调拨 (nèibù diàobō) — Điều chuyển nội bộ", "紧急调拨 (jǐnjí diàobō) — Điều chuyển khẩn cấp", "调拨单 (diàobō dān) — Phiếu điều chuyển"],
+        "example": "三厂那边还有富余，我已经申请紧急调拨两百个过来救急。 (Sān chǎng nàbiān hái yǒu fùyú, wǒ yǐjīng shēnqǐng jǐnjí diàobō liǎngbǎi gè guòlái jiùjí.) — Bên xưởng 3 vẫn còn dư, tôi đã xin điều chuyển khẩn cấp 200 cái sang cứu nguy rồi."
+    },
+    # ==================== BUỔI 7: THU MUA CƠ BẢN & HỐI LIỆU (12 TỪ) ====================
+    {
+        "id": 121, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "供应商", "pinyin": "gōngyìngshāng", "meaning": "Nhà cung cấp (NCC)",
+        "collocations": ["新供应商 (xīn gōngyìngshāng) — Nhà cung cấp mới", "换供应商 (huàn gōngyìngshāng) — Đổi nhà cung cấp", "联系供应商 (liánxì gōngyìngshāng) — Liên hệ nhà cung cấp"],
+        "example": "这家供应商的价格很合理，交期也准时。 (Zhè jiā gōngyìngshāng de jiàgé hěn hélǐ, jiāoqī yě zhǔnshí.) — Nhà cung cấp này giá cả rất hợp lý, thời gian giao hàng cũng đúng hẹn."
+    },
+    {
+        "id": 122, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "询价单", "pinyin": "xúnjiàdān", "meaning": "Phiếu hỏi giá / Yêu cầu báo giá (RFQ)",
+        "collocations": ["发询价单 (fā xúnjiàdān) — Gửi phiếu hỏi giá", "填询价单 (tián xúnjiàdān) — Điền phiếu hỏi giá", "核对询价单 (héduì xúnjiàdān) — Đối chiếu phiếu hỏi giá"],
+        "example": "请把这份询价单发给三家供应商。 (Qǐng bǎ zhè fèn xúnjiàdān fā gěi sān jiā gōngyìngshāng.) — Vui lòng gửi phiếu hỏi giá này cho ba nhà cung cấp."
+    },
+    {
+        "id": 123, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "报价", "pinyin": "bàojià", "meaning": "Báo giá",
+        "collocations": ["给报价 (gěi bàojià) — Gửi báo giá / Cho giá", "确认报价 (quèrèn bàojià) — Xác nhận báo giá", "报价太高 (bàojià tài gāo) — Báo giá quá cao"],
+        "example": "供应商已经发报价了，但是这个价格有点高。 (Gōngyìngshāng yǐjīng fā bàojià le, dànshì zhège jiàgé yǒudiǎn gāo.) — Nhà cung cấp đã gửi báo giá rồi, nhưng mức giá này hơi cao một chút."
+    },
+    {
+        "id": 124, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "采购单", "pinyin": "cǎigòudān", "meaning": "Đơn đặt hàng (PO)",
+        "collocations": ["下采购单 (xià cǎigòudān) — Phát hành / Đặt đơn hàng (PO)", "签采购单 (qiān cǎigòudān) — Ký duyệt đơn đặt hàng", "改采购单 (gǎi cǎigòudān) — Sửa đơn đặt hàng"],
+        "example": "老板签字后，我马上给你们下采购单。 (Lǎobǎn qiānzì hòu, wǒ mǎshàng gěi nǐmen xià cǎigòudān.) — Sau khi sếp ký xong, tôi sẽ lập tức gửi đơn đặt hàng cho bên anh."
+    },
+    {
+        "id": 125, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "交期", "pinyin": "jiāoqī", "meaning": "Thời hạn giao hàng / Ngày giao hàng",
+        "collocations": ["确认交期 (quèrèn jiāoqī) — Xác nhận ngày giao hàng", "交期太长 (jiāoqī tài cháng) — Thời gian giao hàng quá lâu", "赶交期 (gǎn jiāoqī) — Chạy kịp ngày giao hàng"],
+        "example": "这批包装材料的交期是下周一，绝对不能再拖了。 (Zhè pī bāozhuāng cáiliào de jiāoqī shì xià zhōuyī, juéduì bù néng zài tuō le.) — Ngày giao của lô vật liệu đóng gói này là thứ Hai tuần sau, tuyệt đối không thể kéo dài thêm nữa."
+    },
+    {
+        "id": 126, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "催料", "pinyin": "cuīliào", "meaning": "Hối liệu / Giục giao nguyên vật liệu",
+        "collocations": ["天天催料 (tiāntiān cuīliào) — Ngày nào cũng hối liệu", "帮忙催一下料 (bāngmáng cuī yíxià liào) — Giúp giục lô liệu này một chút", "催料表 (cuīliàobiǎo) — Bảng theo dõi hối liệu"],
+        "example": "仓库快没料了，你赶紧打电话去催料吧。 (Cāngkù kuài méi liào le, nǐ gǎnjǐn dǎ diànhuà qù cuīliào ba.) — Kho sắp hết nguyên liệu rồi, bạn mau gọi điện đi hối liệu đi."
+    },
+    {
+        "id": 127, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "延迟", "pinyin": "yánchí", "meaning": "Trì hoãn / Giao trễ",
+        "collocations": ["延迟交货 (yánchí jiāohuò) — Giao hàng trễ hạn", "不能延迟 (bù néng yánchí) — Không thể trễ", "延迟几天 (yánchí jǐ tiān) — Trễ mấy ngày"],
+        "example": "如果这批货延迟交货，我们产线就要停线了。 (Rúguǒ zhè pī huò yánchí jiāohuò, wǒmen chǎnxiàn jiù yào tíngxiàn le.) — Nếu lô hàng này giao trễ, dây chuyền của chúng tôi sẽ phải dừng chuyền mất."
+    },
+    {
+        "id": 128, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "月结", "pinyin": "yuèjié", "meaning": "Công nợ cuối tháng / Thanh toán theo tháng",
+        "collocations": ["月结三十天 (yuèjié sānshí tiān) — Công nợ 30 ngày cuối tháng", "对账月结 (duìzhàng yuèjié) — Đối chiếu công nợ thanh toán tháng", "现金还是月结 (xiànjīn háishi yuèjié) — Tiền mặt hay công nợ tháng"],
+        "example": "我们公司和老供应商一般都是月结三十天。 (Wǒmen gōngsī hé lǎo gōngyìngshāng yìbān dōu shì yuèjié sānshí tiān.) — Công ty chúng tôi và các nhà cung cấp lâu năm thường đều thanh toán công nợ cuối tháng 30 ngày."
+    },
+    {
+        "id": 129, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "验收", "pinyin": "yànshōu", "meaning": "Nghiệm thu / Kiểm nhận hàng nhập",
+        "collocations": ["验收合格 (yànshōu hégé) — Nghiệm thu đạt yêu cầu", "验收不合格 (yànshōu bù hégé) — Nghiệm thu không đạt", "安排验收 (ānpái yànshōu) — Sắp xếp người nghiệm thu"],
+        "example": "货物已经到仓库了，请品质部尽快安排验收。 (Huòwù yǐjīng dào cāngkù le, qǐng pǐnzhìbù jǐnkuài ānpái yànshōu.) — Hàng đã về tới kho rồi, nhờ bộ phận Chất lượng sớm sắp xếp nghiệm thu."
+    },
+    {
+        "id": 130, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "来料不良", "pinyin": "láiliào bùliáng", "meaning": "Nguyên liệu đầu vào bị lỗi (NG)",
+        "collocations": ["发现来料不良 (fāxiàn láiliào bùliáng) — Phát hiện lỗi đầu vào", "来料不良率 (láiliào bùliánglǜ) — Tỷ lệ lỗi nguyên liệu đầu vào", "处理来料不良 (chǔlǐ láiliào bùliáng) — Xử lý nguyên liệu đầu vào bị lỗi"],
+        "example": "IQC刚刚通知，这批配件出现来料不良，不能用。 (IQC gānggāng tōngzhī, zhè pī pèijiàn chūxiàn láiliào bùliáng, bù néng yòng.) — Bộ phận IQC vừa thông báo, lô linh kiện này bị lỗi đầu vào, không dùng được."
+    },
+    {
+        "id": 131, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "退货", "pinyin": "tuìhuò", "meaning": "Trả hàng",
+        "collocations": ["全部退货 (quánbù tuìhuò) — Trả lại toàn bộ", "退货单 (tuìhuòdān) — Phiếu trả hàng", "办理退货 (bànlǐ tuìhuò) — Làm thủ tục trả hàng"],
+        "example": "不良率太高了，老板决定这批货全部退货。 (Bùliánglǜ tài gāo le, lǎobǎn juédìng zhè pī huò quánbù tuìhuò.) — Tỷ lệ lỗi cao quá rồi, sếp quyết định trả lại toàn bộ lô hàng này."
+    },
+    {
+        "id": 132, "lesson": "Buổi 7: Thu mua & Hối liệu",
+        "word": "补货", "pinyin": "bǔhuò", "meaning": "Bù hàng / Giao bù",
+        "collocations": ["马上补货 (mǎshàng bǔhuò) — Giao bù ngay lập tức", "免费补货 (miǎnfèi bǔhuò) — Giao bù miễn phí", "补货交期 (bǔhuò jiāoqī) — Ngày giao hàng bù"],
+        "example": "那两百个不良品，你们必须明天上午免费补货过来。 (Nà liǎngbǎi gè bùliángpǐn, nǐmen bìxū míngtiān shàngwǔ miǎnfèi bǔhuò guòlái.) — Hai trăm sản phẩm lỗi đó, sáng mai bên anh bắt buộc phải giao bù miễn phí sang đây."
+    },
 ]
 
 HISTORY_FILE = "study_history.json"
@@ -720,7 +1132,7 @@ if "card_idx" not in st.session_state:
 if "student_name" not in st.session_state:
     st.session_state.student_name = ""
 if "current_scope" not in st.session_state:
-    st.session_state.current_scope = "Tất cả từ vựng (64 từ)"
+    st.session_state.current_scope = "Tất cả từ vựng (132 từ)"
 
 # STATE CHO TRẮC NGHIỆM TỪNG CÂU
 if "quiz_active_idx" not in st.session_state:
@@ -751,10 +1163,14 @@ if s_name:
 # --- 1. PHẠM VI BÀI HỌC (LỌC THEO BÀI) ---
 st.markdown("**Phạm vi từ vựng bài học:**")
 scope_options = [
-    "Tất cả từ vựng (64 từ)",
+    "Tất cả từ vựng (132 từ)",
     "Buổi 1: Sơ đồ & Bộ phận (26 từ)",
     "Buổi 2: WeChat & Chấm công (18 từ)",
-    "Buổi 3: 5S, An toàn & Họp đầu ca (20 từ)"
+    "Buổi 3: 5S, An toàn & Họp đầu ca (20 từ)",
+    "Buổi 4: Bảng BOM & Vật tư (22 từ)",
+    "Buổi 5: Nghiệp vụ Kho & FIFO (22 từ)",
+    "Buổi 6: Kiểm kê & Thiếu liệu (12 từ)",
+    "Buổi 7: Thu mua & Hối liệu (12 từ)"
 ]
 
 selected_scope = st.radio(
@@ -780,6 +1196,14 @@ elif selected_scope == "Buổi 2: WeChat & Chấm công (18 từ)":
     current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 2: WeChat & Chấm công"]
 elif selected_scope == "Buổi 3: 5S, An toàn & Họp đầu ca (20 từ)":
     current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 3: 5S, An toàn & Họp đầu ca"]
+elif selected_scope == "Buổi 4: Bảng BOM & Vật tư (22 từ)":
+    current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 4: Bảng BOM & Vật tư"]
+elif selected_scope == "Buổi 5: Nghiệp vụ Kho & FIFO (22 từ)":
+    current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 5: Nghiệp vụ Kho & FIFO"]
+elif selected_scope == "Buổi 6: Kiểm kê & Thiếu liệu (12 từ)":
+    current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 6: Kiểm kê & Thiếu liệu"]
+elif selected_scope == "Buổi 7: Thu mua & Hối liệu (12 từ)":
+    current_vocab = [w for w in VOCAB_DATA if w["lesson"] == "Buổi 7: Thu mua & Hối liệu"]
 else:
     current_vocab = VOCAB_DATA
 
